@@ -1,0 +1,60 @@
+# FAQ
+
+**My lightning spells cost runes. Where do I get them?**
+Without RunelessRPG every lightning spell costs one Lightning Rune, like the Wizards spells cost theirs. Stormcaller adds
+the recipes the Runes mod is missing: Cobblestone + Copper Ingot (2 runes) or + Lightning Rod (4 runes), more at the Rune
+Crafting Altar. The Wizard Merchant sells 8 runes for 2 Emeralds. Or install
+[RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg): then the spells cost mana by their tier and no
+runes at all. See [Getting started](Getting-Started).
+
+**I can't find the Amber Lightning Staff.**
+It needs [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge), like the tier 4 staves of
+Wizards. Without Better End it does not exist (not in the creative tab, not in JEI). With Better End it is crafted from
+Amber Gems, Aeternium Ingots and a Lightning Rod, or found in tier 4 loot. A pack without Better End can register it
+anyway with `ignore_items_required_mods` in `config/stormcaller/tweaks.json`. See [[Equipment]].
+
+**I have no rings, amulets or relics.**
+They only exist with [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) (or Accessories with its Curios
+layer). They have no recipes; they drop from loot of the RPG Series tiers (rings and amulets in tier 4 accessories,
+relics in tier 1 to 3 relics). See [Jewelry and relics](Jewelry-and-Relics).
+
+**The Stormcaller root in the skill tree is locked.**
+You already have a class in the Class Skills tab (More RPG Classes – Skill Tree). Stormcaller counts as a class of its
+own, so you choose one. Use the Orb of Oblivion to reset, or switch the lock off with `class_lock = false` in
+`stormcaller-server.toml`. See [Skill tree](Skill-Tree).
+
+**My roll passives (Static Trap, Charged Roll) do nothing.**
+They need [Combat Roll](https://www.curseforge.com/minecraft/mc-mods/combat-roll). Without it their tooltip shows a red
+note.
+
+**Why does the Thunderstorm only hit 3 enemies?**
+On purpose: every second the cloud strikes up to 3 enemies beneath it, picked at random. When it hit every enemy
+every second, with the shock stacking on top, it was too strong against large groups. With 3 or fewer enemies all of
+them are hit. Packs can change the number, see [Changing spell values](Changing-Spell-Values).
+
+**Why don't I see my armor trim on the robes?**
+The robes have their own models, and the vanilla trim patterns do not fit on them. A trim can still be applied and is
+listed in the tooltip, but it is not drawn.
+
+**Is there a tier 4 wand?**
+No. Wizards has no tier 4 wand either; the tier 4 weapons are staves: the Amber Lightning Staff (with Better End) and the
+unique Stormbringer Staff.
+
+**Why is the Novice Wand still a fire wand?**
+Its spell is fixed in the code of Wizards. Spark is cast with the Lightning Wand.
+
+**Where is Lightning Bolt on my Wizard Staff?**
+It is in the spell choices of the Wizard Staff. A new staff picks one of its tier 1 spells; at the Spell Binding Table
+Lightning Bolt replaces the other spell, it does not come on top.
+
+**Why does a boss not get stunned?**
+Bosses (`#stormcaller:shock_resistant`) are slowed instead, so their attack patterns never get stuck. They still get
+the stages of Shocked. See [[Shock]].
+
+**I changed a spell file and nothing happened.**
+Spells are only loaded when the world is joined or the server starts; `/reload` does not reload them. See
+[Changing spell values](Changing-Spell-Values).
+
+**The cloud or the elemental looks wrong with my shader pack.**
+They are tested with Complementary and Euphoria Patches. Please report other packs with a screenshot on the
+[issue tracker](https://github.com/Drehverschluss/Stormcaller/issues).
