@@ -35,13 +35,14 @@ your Shock Chance is added to it (see [[Shock]]).
 | 0 | Spark | 4 |
 | 1 | Lightning Bolt | 5 |
 | 2 | Chain Lightning, Lightning Nova | 7 |
-| 3 | Static Shield, Lightning Strike | 10 |
+| 3 | Static Shield, Lightning Strike; Ball Lightning of the Stormbringer Staff | 10 |
 | 4 | Thunderstorm, Storm Elemental | 14 |
 
 ![Mana in the tooltip](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/tooltip-wand-lightning-mana.png)
 
-The Storm Orb, all passives (Skyfall, Ball Lightning, Static Lodestone, the skill tree passives) and the spells of the
-Storm Elemental cost nothing.
+The Storm Orb, all passives (Skyfall, Stored Charge, Ball Lightning of the relic, Static Lodestone, the skill tree
+passives), the hits of the Ball Lightning and the spells of the Storm Elemental cost nothing. The Ball Lightning of the
+Stormbringer Staff costs like a tier 3 spell (one rune, or 10 mana with RunelessRPG).
 
 ## Spark (tier 0)
 
@@ -127,12 +128,15 @@ Like the Frost Elemental of Wizards, it stays for its full time when you die, lo
 |---|---|
 | Fulgurite Chain Lightning (`fulgurite_chain_lightning`) | 4-piece bonus of the Fulgurite Robe |
 | Stormweave Thunderstorm (`stormweave_thunderstorm`) | 4-piece bonus of the Stormweave Robe |
+| Ball Lightning (`ball_lightning_staff`) | Active spell of the Stormbringer Staff, see [[Equipment]] |
 | Skyfall (`skyfall`) | Passive of the Stormbringer Staff |
-| Static Lodestone, Storm Orb, Ball Lightning | Relics, see [Jewelry and relics](Jewelry-and-Relics) |
-| Ball Lightning: Strike (`ball_lightning_zap`), Ball Lightning: Discharge (`ball_lightning_discharge`) | The hits of the Ball Lightning |
+| Stored Charge (`stored_charge`) | Passive of the Amber Lightning Staff, see [[Equipment]] |
+| Static Lodestone, Storm Orb, Ball Lightning (`ball_lightning`) | Relics, see [Jewelry and relics](Jewelry-and-Relics) |
+| Ball Lightning: Strike (`ball_lightning_zap`), Ball Lightning: Discharge (`ball_lightning_discharge`) | The hits of the relic's Ball Lightning (passive, they trigger nothing) |
+| Ball Lightning: Strike (`ball_lightning_staff_zap`), Ball Lightning: Discharge (`ball_lightning_staff_discharge`) | The hits of the Stormbringer's Ball Lightning (active, no cost, they trigger like a lightning spell hit) |
 | Charged Ground (`charged_ground_field`) | The ground field of the skill tree modifier Charged Ground |
 
-Stormcaller has more spell files: the passives of items (Skyfall, Ball Lightning, Static Lodestone, Storm Orb, see
-[[Equipment]] and [Jewelry and relics](Jewelry-and-Relics)), the set bonuses (`fulgurite_chain_lightning`,
-`stormweave_thunderstorm`) and the skill tree nodes (see [Skill tree](Skill-Tree)). 41 spell files in total, all in
-`data/stormcaller/spell/`.
+Stormcaller has more spell files: the spells of items (Ball Lightning and Skyfall of the Stormbringer Staff, Stored
+Charge, the relics Ball Lightning, Static Lodestone and Storm Orb, see [[Equipment]] and
+[Jewelry and relics](Jewelry-and-Relics)), the set bonuses (`fulgurite_chain_lightning`, `stormweave_thunderstorm`)
+and the skill tree nodes (see [Skill tree](Skill-Tree)). 45 spell files in total, all in `data/stormcaller/spell/`.

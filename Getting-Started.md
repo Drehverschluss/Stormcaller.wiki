@@ -16,6 +16,8 @@ You can start with the tier 1 gear of Wizards. Stormcaller gives it lightning po
 - The Novice Wand of Wizards stays a fire wand. Spark is cast with the Lightning Wand.
 - The values and the switch are in `stormcaller-server.toml`, section `[wizards_tier_one]` (see [[Configuration]]).
   An entry for `spell_power:lightning` in `config/wizards/equipment_v2.json` always wins, nothing is counted twice.
+- The lightning line always sits right under Frost Spell Power in the tooltip, also when a pack adds mana or other
+  lines in the Wizards config.
 
 ## First recipes
 

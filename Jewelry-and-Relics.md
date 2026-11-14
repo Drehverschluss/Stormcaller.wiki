@@ -34,8 +34,10 @@ Two unique pairs: **Stormheart** for speed, **Thunderstrike** for impact. Values
 | Storm Orb | 2 | Use: Storm Power, +20 % Lightning Spell Power for 10 s | – (use) | 60 s |
 | Caged Ball Lightning | 3 | Releases a Ball Lightning (below) | 15 % per lightning spell hit | 30 s |
 
-- "Lightning spell hit" means a damaging hit of an active lightning spell. Hits of the Ball Lightning, Skyfall and
-  other passives do not count, so the relics never trigger each other in a chain.
+- "Lightning spell hit" means a damaging hit of an active lightning spell. Hits of the relic's Ball Lightning, Skyfall
+  and other passives do not count, so the relics never trigger each other in a chain. The Ball Lightning of the
+  Stormbringer Staff is an active spell: its hits count and can trigger the relics (see [[Equipment]]). A relic ball
+  started that way triggers nothing either.
 - The **Storm Orb** costs nothing (no rune, no mana with RunelessRPG). It shows up in the spell bar with every weapon,
   like the orbs of Relics.
 - Relics on cooldown cannot be taken off, like those of Relics.
@@ -52,7 +54,9 @@ The passive of the Caged Ball Lightning:
   0.15 × Lightning Spell Power, 10 % shock chance.
 - Enemies it passes through take 0.5 × Lightning Spell Power once, 25 % shock chance.
 - It goes through enemies, stops at walls and keeps striking there.
-- Only one ball per player at a time. It ends when you die, log out or change dimension.
+- Only one relic ball per player at a time. Its cooldown is not shortened by Spell Haste. It ends when you die, log out
+  or change dimension.
+- The Stormbringer Staff casts the same ball as an active spell; its balls are counted apart (see [[Equipment]]).
 - It picks its targets by the same rules as Spell Engine's area spells: animals yes (with the default
   `player_relation_to_passives`), allies, pets and friendly entities no.
 

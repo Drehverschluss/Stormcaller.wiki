@@ -256,6 +256,8 @@ tokens of Spell Engine (`{damage}`, `{ricochet}`, `{cloud_duration}`, `{cloud_ra
 | `{conductor_cooldown}` | Cooldown of Chain Lightning, used by Chain Conductor (skill tree) |
 | `{field_duration}`, `{field_radius}`, `{field_damage}`, `{field_shock}` | The ground field of Charged Ground (`charged_ground_field.json`) |
 | `{ball_duration}`, `{ball_pulse}`, `{ball_range}`, `{ball_targets}`, `{ball_cooldown}`, `{ball_zap_damage}`, `{ball_zap_shock}`, `{ball_discharge_damage}`, `{ball_discharge_shock}` | Ball Lightning (`trinkets.json` and the spells `ball_lightning_zap`, `ball_lightning_discharge`) |
+| `{ball_staff_max}` | Most staff balls at once (`[ball_lightning] max_staff_balls`). In the description of `ball_lightning_staff` the other `{ball_…}` tokens read its own helper spells `ball_lightning_staff_zap` and `ball_lightning_staff_discharge` |
+| `{charge_max}`, `{charge_ricochet}`, `{charge_decay}`, `{charge_shock}` | Stored Charge (`[stored_charge]` of `stormcaller-server.toml`) |
 
 The line "Shock chance: …" or "Always shocks." is added to every spell with a shock marker.
 

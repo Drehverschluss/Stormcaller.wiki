@@ -17,8 +17,9 @@ wands, staves and a spell book. Minecraft 1.21.1, NeoForge.
 - **Shock**: every lightning hit can shock. Shocked targets take more lightning damage and are stunned for a moment,
   bosses are slowed instead. New attribute **Shock Chance**. See [[Shock]].
 - **Equipment**: Lightning Robe (tier 2), Netherite Lightning Robe (tier 3), two tier 4 sets with set bonuses
-  (Fulgurite and Stormweave), wands, staves, the Amber Lightning Staff and the unique Stormbringer Staff. The Wizard
-  Robe and the Wizard Staff of Wizards get lightning power too. See [[Equipment]].
+  (Fulgurite and Stormweave), wands, staves, the Amber Lightning Staff with its passive Stored Charge and the unique
+  Stormbringer Staff with Ball Lightning and Skyfall. The Wizard Robe and the Wizard Staff of Wizards get lightning power
+  too. See [[Equipment]].
 - **Jewelry and relics** (with Curios API): two unique ring and amulet pairs and three relics. See
   [Jewelry and relics](Jewelry-and-Relics).
 - **Skill tree** (with Skill Tree (RPG Series)): a Stormcaller tab with 28 nodes. See [Skill tree](Skill-Tree).

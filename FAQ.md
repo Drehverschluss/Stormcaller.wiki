@@ -13,6 +13,20 @@ Wizards. Without Better End it does not exist (not in the creative tab, not in J
 Amber Gems, Aeternium Ingots and a Lightning Rod, or found in tier 4 loot. A pack without Better End can register it
 anyway with `ignore_items_required_mods` in `config/stormcaller/tweaks.json`. See [[Equipment]].
 
+**My Stormbringer Staff still shows +8 Lightning Spell Power.**
+Since 0.2.0 the default is +10, but an existing `config/stormcaller/equipment.json` keeps the old +8. Set the `value`
+under `staff_stormbringer` to `10.0`, or delete the `staff_stormbringer` entry so it is written again with the new
+default. Server and client need the same file. See [[Equipment]].
+
+**How many balls can the Stormbringer Staff have out at once?**
+Each ball lives 10 s and the spell has a 30 s cooldown, so normally one. Spell Haste shortens the cooldown: from +200 %
+haste two balls overlap, from +500 % three. More than 3 staff balls are never out (`max_staff_balls`); the ball of the
+Caged Ball Lightning comes on top and stays at one.
+
+**Do I still need `spell_power:lightning` in the Wizards config to put the line under Frost?**
+No, since 0.2.0 Stormcaller places the lightning line of the Wizard Robe and the Wizard Staff right under Frost Spell
+Power by itself. An existing entry does no harm: it wins and nothing counts twice.
+
 **I have no rings, amulets or relics.**
 They only exist with [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) (or Accessories with its Curios
 layer). They have no recipes; they drop from loot of the RPG Series tiers (rings and amulets in tier 4 accessories,

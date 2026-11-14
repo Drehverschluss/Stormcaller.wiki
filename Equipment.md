@@ -61,8 +61,8 @@ materials of the RPG Series drop. See [Loot, trades and advancements](Loot-Trade
 | Netherite Lightning Wand | 3 | +5.5 | Spark | Smithing: Netherite Upgrade + Lightning Wand + Netherite Ingot |
 | Lightning Staff | 2 | +6 | Lightning Bolt | Crafting: Lightning Rod, Copper Ingots, Stick, Iron Ingot |
 | Netherite Lightning Staff | 3 | +7 | Lightning Bolt | Smithing: Netherite Upgrade + Lightning Staff + Netherite Ingot |
-| Amber Lightning Staff | 4 | +8 | Lightning Bolt | Crafting, needs Better End |
-| Stormbringer Staff | 5 (unique) | +8 | Lightning Bolt + passive Skyfall | Loot only |
+| Amber Lightning Staff | 4 | +8 | Lightning Bolt + passive Stored Charge | Crafting, needs Better End |
+| Stormbringer Staff | 5 (unique) | +10 | Lightning Bolt and Ball Lightning + passive Skyfall | Loot only |
 
 - Wands: 3 attack damage, 1.6 attack speed, one-handed with Better Combat. Staves: 5 attack damage, 1 attack speed,
   two-handed with Better Combat. Each weapon has its Better Combat file (`bettercombat:wand` or `bettercombat:staff`).
@@ -82,11 +82,50 @@ the loot tag `#rpg_series:loot_tier/tier_4_weapons`.
 - `ignore_items_required_mods: true` in `config/stormcaller/tweaks.json` registers it anyway (without a recipe, then it
   only comes from loot and commands). Server and client need the same value; it needs a restart.
 
+**Stored Charge** (passive, only while the staff is in the main hand):
+
+- Every damaging hit of an active lightning spell gives the staff **1 charge**, at most one per tick. That is Lightning
+  Bolt and the spells of the Tome of Lightning cast with the staff in hand, and the hits of the Ball Lightning of the
+  Stormbringer Staff. Passives (Skyfall, the Ball Lightning of the relic, Static Trap and the other skill passives) do
+  not charge.
+- The charges show as the effect **Stored Charge** (stage I to V). At **5 charges** the staff is full.
+- At full charge your **next Lightning Bolt** cast with the staff discharges: it jumps to **2 more targets** (4 jumps
+  instead of 2, so up to 5 hits) and **every hit shocks** (bosses are slowed instead of stunned, as always). Jumps from
+  other sources (modifiers) add up. After that the charge is empty, and the hits of the discharging bolt **do not
+  charge** it: it fills only through later hits (`discharge_hits_charge = true` lets them charge again). Other spells
+  never discharge it.
+- The whole charge fades **15 s** after the last hit that charged it, also a full one.
+- Values in `[stored_charge]` of `stormcaller-server.toml` (see [[Configuration]]), the trigger in the spell file
+  `stormcaller:stored_charge`.
+
 ### Stormbringer Staff
 
 A unique staff (tier 5, rare), like the unique staves of Arsenal. No recipe: it only drops as loot
 (`#rpg_series:loot_tier/tier_5_weapons`). It has a 3D model in the hand, and small arcs jump at its crystal now and
-then (client option `crystal_arcs`).
+then (client option `crystal_arcs`). **+10 Lightning Spell Power** (since 0.2.0, before +8).
+
+> **Updating from 0.1.0:** +10 is the default of `config/stormcaller/equipment.json`. A file written by 0.1.0 keeps +8.
+> To get +10, set the `value` under `staff_stormbringer` to `10.0`, or delete the `staff_stormbringer` entry: it is
+> written again with the new default on the next start.
+
+It has three spells: **Lightning Bolt** (main spell), **Ball Lightning** (second slot of the spell hotbar) and the
+passive **Skyfall**.
+
+**Ball Lightning** (active, tier 3):
+
+- Instant cast. Costs one Lightning Rune, or 10 mana with RunelessRPG. Cooldown **30 s**, shortened by Spell Haste
+  (30 s ÷ (1 + haste bonus): +100 % → 15 s, +300 % → 7.5 s).
+- No target needed: the ball appears 1.5 blocks in front of you and drifts **where you look** at 2 blocks per second for
+  10 s. It is the same ball as the one of the [Caged Ball Lightning](Jewelry-and-Relics): every 0.5 s it strikes up to 3
+  enemies within 4 blocks for 0.15 × Lightning Spell Power (10 % shock chance), and enemies it passes through take 0.5 ×
+  Lightning Spell Power once (25 % shock chance).
+- Its hits count as **your lightning spell hits**: they can trigger Skyfall, the Static Lodestone, the Caged Ball
+  Lightning, set bonuses and skill passives. The ball of the relic still triggers nothing, so there is no chain.
+- Every staff ball lives its full 10 s; a new one does not replace an old one. How many fly at once depends on the
+  cooldown, so on Spell Haste: 2 balls from +200 % haste, 3 from +500 %. At most **3 staff balls** per player
+  (`[ball_lightning] max_staff_balls`); at the limit the oldest one ends when you cast again. The ball of the relic
+  counts on its own (up to 3 from the staff plus 1 from the relic).
+- All balls end when you die, log out or change dimension.
 
 **Skyfall** (passive, only while the staff is in the main hand): a hit of a lightning spell on a **shocked** enemy has
 a 25 % chance to call a bolt from the sky onto it. The bolt deals 0.4 × Lightning Spell Power to enemies within 2 blocks

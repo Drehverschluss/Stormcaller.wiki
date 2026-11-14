@@ -6,16 +6,17 @@ jumps, shock chance …) are not in a config; they live in the spell files and a
 
 | File | Side | Content | When a change applies |
 |---|---|---|---|
-| `stormcaller-server.toml` | server (sent to clients) | Tier 1 lightning values, shock, ricochet fix, merchant offers, skill tree lock | While the game runs (except `[wizards_tier_one]`: restart) |
+| `stormcaller-server.toml` | server (sent to clients) | Tier 1 lightning values, shock, ricochet fix, merchant offers, skill tree lock, staff balls, Stored Charge | While the game runs (except `[wizards_tier_one]`: restart) |
 | `stormcaller-client.toml` | client only | Lightning visuals | As soon as the file is saved |
 | `stormcaller/equipment.json` | server and client | Robes and weapons | Restart |
 | `stormcaller/effects.json` | server and client | Static Shield, Galvanic Rush | Restart |
 | `stormcaller/summoned_entities.json` | server and client | Storm Elemental base values | Restart |
-| `stormcaller/trinkets.json` | server and client | Rings, amulets, relic effects, Ball Lightning | Restart |
+| `stormcaller/trinkets.json` | server and client | Rings, amulets, relic effects, Ball Lightning (relic and Stormbringer Staff) | Restart |
 | `stormcaller/tweaks.json` | server and client | Items that need other mods | Restart |
 
 - The **server TOML** is sent to every client when it logs in, so item tooltips on the client show the values the
-  server uses. NeoForge reloads it when the file changes.
+  server uses. NeoForge reloads it when the file changes; players who are already online see a changed value in the
+  tooltips after they log in again.
 - The **JSON files are not sent** to the clients. They are read once at startup on each side. On a server, give the
   clients the same files, otherwise their tooltips show other numbers than the server uses (and with `tweaks.json` the
   item lists would not match).
@@ -28,6 +29,10 @@ jumps, shock chance …) are not in a config; they live in the spell files and a
 Lightning power for the tier 1 gear of Wizards. Stormcaller uses the same modifier ids as Spell Engine, so an entry for
 `spell_power:lightning` in `config/wizards/equipment_v2.json` always wins and nothing counts twice. Changes need a
 restart (players keep the old values until then).
+
+The lightning line is placed right under Frost Spell Power in the tooltip, also when a pack adds more attributes (such
+as mana) in the Wizards config. Since 0.2.0 a pack does not need its own `spell_power:lightning` entry for that. If it
+has one, that entry stays where the Wizards config puts it.
 
 | Option | Default | Range | Meaning |
 |---|---|---|---|
@@ -77,6 +82,28 @@ Only used with Skill Tree (RPG Series).
 |---|---|---|
 | `class_lock` | true | Stormcaller counts as a class: a player with a class in the Class Skills tab cannot take the Stormcaller root, and the other way round. Players who already have both keep them. See [Skill tree](Skill-Tree) |
 
+### `[ball_lightning]`
+
+Ball Lightning of the Stormbringer Staff (see [[Equipment]]). Movement, lifetime, pulse, range and target count of all
+balls are in `trinkets.json`, chance, cooldown, damage and shock chance in the spell files.
+
+| Option | Default | Range | Meaning |
+|---|---|---|---|
+| `max_staff_balls` | 3 | 1 – 10 | Most staff balls one player can have at once. Each lives its full time; at the limit, casting again ends the oldest one. The relic ball counts on its own (always one at most) |
+
+### `[stored_charge]`
+
+Stored Charge, the passive of the Amber Lightning Staff (see [[Equipment]]). The trigger (which hits charge, at most
+one per tick) is in the spell file `stormcaller:stored_charge`.
+
+| Option | Default | Range | Meaning |
+|---|---|---|---|
+| `max_charges` | 5 | 1 – 50 | Charges for a full staff (stages of the effect Stored Charge) |
+| `extra_ricochets` | 2 | 0 – 20 | Extra jumps of the discharging Lightning Bolt, added to those of the spell and its modifiers |
+| `decay_seconds` | 15.0 | 1 – 600 | The whole charge fades this long after the last hit that charged it |
+| `discharge_shock_chance` | 1.0 | 0 – 1 | Base shock chance of every hit of the discharging Lightning Bolt (1.0 = always; bosses are slowed instead of stunned) |
+| `discharge_hits_charge` | false | | true: the hits of the discharging Lightning Bolt charge the staff again (in groups of 5 or more enemies it is full again right away). false: they give no charge |
+
 ## `stormcaller-client.toml`
 
 Only changes what this client draws; spells work the same either way.
@@ -93,7 +120,9 @@ Only changes what this client draws; spells work the same either way.
 Robes and weapons, in the same format as the equipment configs of Wizards (Spell Engine). Two sections:
 
 **`weapons`**, keyed by item path (`wand_lightning`, `wand_netherite_lightning`, `staff_lightning`,
-`staff_netherite_lightning`, `staff_stormbringer`; `staff_amber_lightning` only appears when the staff is registered):
+`staff_netherite_lightning`, `staff_stormbringer`; `staff_amber_lightning` only appears when the staff is registered).
+The Stormbringer Staff has +10 Lightning Spell Power by default since 0.2.0; a file written by 0.1.0 keeps its +8 (set
+the value to 10 or delete the entry to get the new default).
 
 | Field | Meaning |
 |---|---|
@@ -197,7 +226,9 @@ Values of the jewelry and relics (only used with Curios API). The file has a `_c
 | `ball_lightning.max_targets` | Enemies struck per pulse, nearest first (3, range 0 – 16) |
 | `ball_lightning.spawn_distance` | The ball appears this many blocks in front of the player (1.5, range 0 – 8) |
 
-Chance, cooldown, damage and shock chance of the relics are in their spell files (datapack).
+These values apply to the ball of the Caged Ball Lightning and to the ball of the Stormbringer Staff. The section is read
+also without Curios API. Chance, cooldown, damage and shock chance are in the spell files (datapack), the most staff
+balls at once in `stormcaller-server.toml` (`[ball_lightning]`).
 
 ```json
 "ball_lightning": {
