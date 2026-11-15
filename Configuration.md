@@ -6,7 +6,7 @@ jumps, shock chance …) are not in a config; they live in the spell files and a
 
 | File | Side | Content | When a change applies |
 |---|---|---|---|
-| `stormcaller-server.toml` | server (sent to clients) | Tier 1 lightning values, shock, ricochet fix, merchant offers, skill tree lock, staff balls, Stored Charge | While the game runs (except `[wizards_tier_one]`: restart) |
+| `stormcaller-server.toml` | server (sent to clients) | Tier 1 lightning values, shock, ricochet fix, merchant offers, skill tree (where the branch goes, Lightning Bolt nodes, lock), staff balls, Stored Charge | While the game runs (except `[wizards_tier_one]`: restart) |
 | `stormcaller-client.toml` | client only | Lightning visuals | As soon as the file is saved |
 | `stormcaller/equipment.json` | server and client | Robes and weapons | Restart |
 | `stormcaller/effects.json` | server and client | Static Shield, Galvanic Rush | Restart |
@@ -90,11 +90,38 @@ If your pack or a guide still uses `fix_all_spells`, please change it to the new
 
 ### `[skill_tree]`
 
-Only used with Skill Tree (RPG Series).
+Only used with Skill Tree (RPG Series). Changes apply after `/reload` or a restart. See [Skill tree](Skill-Tree) for what
+happens to taken nodes when the branch moves.
 
 | Option | Default | Meaning |
 |---|---|---|
-| `class_lock` | true | Stormcaller counts as a class: a player with a class in the Class Skills tab cannot take the Stormcaller root, and the other way round. Players who already have both keep them. See [Skill tree](Skill-Tree) |
+| `mode` | `"class_tree"` | Where the Stormcaller branch goes. `class_tree`: into the Class Skills tab of Skill Tree, also with More RPG Classes – Skill Tree (then into its circle). `auto`: like `class_tree`, but with More RPG Classes the separate Stormcaller tab. `own_tab`: always the separate tab, like up to 0.3.0 |
+| `class_tree_layout` | `"respace"` | How the branch gets its place in the Class Skills tab. `respace`: all branches of the circle are spread out evenly again and move a little further out if needed (only positions change). `gap`: the other branches stay, the Stormcaller branch starts further out between two of them. `respace` falls back to `gap` if the circle is not regular |
+| `weapon_skills` | true | Three Lightning Bolt nodes in the Weapon Skills tab. With More RPG Classes only with `mode = "class_tree"` (then in its Weapon Skills tab) |
+| `class_lock` | true | Separate tab only: a player with a class in the Class Skills tab cannot take the Stormcaller root, and the other way round. Players who already have both keep them. In the Class Skills tab itself only one class can be taken anyway |
+
+**New default in 0.4.0:** `mode = "class_tree"`. Configs from 0.3.0 get the new keys with their defaults on the first
+start. A config in which `mode` is already set keeps its value.
+
+Examples:
+
+```toml
+[skill_tree]
+# More RPG Classes - Skill Tree installed, but keep the separate Stormcaller tab (no Lightning Bolt nodes then)
+mode = "auto"
+```
+
+```toml
+[skill_tree]
+# Class Skills tab, but leave the other branches where they are
+mode = "class_tree"
+class_tree_layout = "gap"
+# no Lightning Bolt nodes in the Weapon Skills tab
+weapon_skills = false
+```
+
+The place of the branch and of the Lightning Bolt nodes is data, see
+[Skill tree: For pack makers](Skill-Tree#for-pack-makers).
 
 ### `[ball_lightning]`
 

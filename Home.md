@@ -22,7 +22,8 @@ wands, staves and a spell book. Minecraft 1.21.1, NeoForge.
   too. Since 0.3.0 the robes have a new look; the old one is a built-in resource pack. See [[Equipment]].
 - **Jewelry and relics** (with Curios API): two unique ring and amulet pairs and three relics. See
   [Jewelry and relics](Jewelry-and-Relics).
-- **Skill tree** (with Skill Tree (RPG Series)): a Stormcaller tab with 28 nodes. See [Skill tree](Skill-Tree).
+- **Skill tree** (with Skill Tree (RPG Series)): Stormcaller is a class in the Class Skills tab (28 nodes), and
+  Lightning Bolt has three nodes in the Weapon Skills tab. See [Skill tree](Skill-Tree).
 - **Loot, trades, advancements**: lightning items drop through the RPG Series loot tiers, the Wizard Merchant sells
   lightning offers, and a chain of advancements follows your path. See
   [Loot, trades and advancements](Loot-Trades-and-Advancements).
@@ -56,7 +57,7 @@ Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Ligh
 | Mod | What it adds | Without it |
 |---|---|---|
 | [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) | Rings, amulets and relics (Accessories works too, through a Curios compatibility layer) | The jewelry and relic items do not exist |
-| [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) | The Stormcaller skill tree tab | No Stormcaller tab |
+| [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) | Stormcaller as a class in the Class Skills tab, Lightning Bolt nodes in the Weapon Skills tab | No Stormcaller nodes |
 | [Combat Roll](https://www.curseforge.com/minecraft/mc-mods/combat-roll) | The two roll passives of the skill tree | They can be taken, but never trigger (red note in the tooltip) |
 | [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) | The Amber Lightning Staff and its recipe | No Amber Lightning Staff |
 
@@ -71,7 +72,7 @@ Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Ligh
 | [[Shock]] | Shock chance, Shocked, stun, bosses |
 | [[Equipment]] | Robes, set bonuses, weapons, smithing |
 | [Jewelry and relics](Jewelry-and-Relics) | Rings, amulets and relics (Curios API) |
-| [Skill tree](Skill-Tree) | The Stormcaller tab (Skill Tree) |
+| [Skill tree](Skill-Tree) | The Stormcaller class and the Lightning Bolt nodes (Skill Tree) |
 | [Loot, trades and advancements](Loot-Trades-and-Advancements) | Loot tiers and tags, Wizard Merchant, advancements |
 | [[Configuration]] | All config files and options |
 | [Changing spell values](Changing-Spell-Values) | Spell values with a datapack, shock and target markers |

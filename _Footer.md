@@ -1,1 +1,1 @@
-Stormcaller (RPG Series Plus) for NeoForge 1.21.1 · CurseForge (coming soon) · [Source](https://github.com/Drehverschluss/Stormcaller) · [Report a bug](https://github.com/Drehverschluss/Stormcaller/issues)
+Stormcaller (RPG Series Plus) for NeoForge 1.21.1 · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stormcaller-rpg-series-plus) · [Source](https://github.com/Drehverschluss/Stormcaller) · [Report a bug](https://github.com/Drehverschluss/Stormcaller/issues)

@@ -32,10 +32,16 @@ They only exist with [Curios API](https://www.curseforge.com/minecraft/mc-mods/c
 layer). They have no recipes; they drop from loot of the RPG Series tiers (rings and amulets in tier 4 accessories,
 relics in tier 1 to 3 relics). See [Jewelry and relics](Jewelry-and-Relics).
 
+**Where is the Stormcaller tab?**
+Since 0.4.0 Stormcaller is a class in the Class Skills tab of Skill Tree (also with More RPG Classes – Skill Tree), and
+Lightning Bolt has its nodes in the Weapon Skills tab. Nodes you had in the old tab were reset on the first start, the
+points can be spent again. Want the separate tab back? Set `mode = "own_tab"` in `stormcaller-server.toml`. See
+[Skill tree](Skill-Tree).
+
 **The Stormcaller root in the skill tree is locked.**
-You already have a class in the Class Skills tab (More RPG Classes – Skill Tree). Stormcaller counts as a class of its
-own, so you choose one. Use the Orb of Oblivion to reset, or switch the lock off with `class_lock = false` in
-`stormcaller-server.toml`. See [Skill tree](Skill-Tree).
+This only happens in the separate Stormcaller tab: you already have a class in the Class Skills tab. Stormcaller counts
+as a class of its own, so you choose one. Use the Orb of Oblivion to reset, or switch the lock off with
+`class_lock = false` in `stormcaller-server.toml`. See [Skill tree](Skill-Tree).
 
 **My roll passives (Static Trap, Charged Roll) do nothing.**
 They need [Combat Roll](https://www.curseforge.com/minecraft/mc-mods/combat-roll). Without it their tooltip shows a red

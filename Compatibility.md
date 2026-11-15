@@ -22,18 +22,22 @@ The versions are the ones I tested with; they are the lower limits in the mod fi
 | [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg) | 0.1.0 | Mana instead of runes; the lightning spells cost 4 / 5 / 7 / 10 / 14 mana by tier, the Storm Orb and all passives nothing (recommended) |
 | [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) | 9.5.1 | Rings, amulets and relics, see [Jewelry and relics](Jewelry-and-Relics) |
 | Accessories with its Curios compatibility layer | 1.1.0-beta.54, layer 0.1.13 | The same items in the Accessories slots |
-| [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) with Pufferfish's Skills | 1.6.1, 0.19.2 | The Stormcaller tab, see [Skill tree](Skill-Tree) |
+| [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) with Pufferfish's Skills | 1.6.1, 0.19.2 | Stormcaller as a class in the Class Skills tab and Lightning Bolt nodes in the Weapon Skills tab, see [Skill tree](Skill-Tree) |
 | [Combat Roll](https://www.curseforge.com/minecraft/mc-mods/combat-roll) | 2.0.6 | The roll passives of the skill tree |
 | [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) | 21.0.39 | The Amber Lightning Staff and its recipe |
 
 Mods that are not installed are simply skipped: tag entries are optional, the jewelry only exists with Curios, the skill
-tab only loads with Skill Tree, and the Amber Lightning Staff only with Better End.
+nodes only load with Skill Tree, and the Amber Lightning Staff only with Better End.
 
 ## Other mods
 
 - **Jewelry (RPG Series), Relics (RPG Series)**: Stormcaller's rings and relics fill the lightning gaps next to theirs
   (Jewelry already has citrine rings with lightning power). Neither is needed.
-- **More RPG Classes – Skill Tree**: Stormcaller's tab is locked against its class tab, see [Skill tree](Skill-Tree).
+- **More RPG Classes – Skill Tree** (tested 1.3.1): by default Stormcaller joins its class circle and its Weapon Skills
+  tab. With `mode = "auto"` or `"own_tab"` Stormcaller keeps its separate tab, locked against the class tab. See
+  [Skill tree](Skill-Tree).
+- **Samurai RPG Class** (tested 1.0.4): Stormcaller adds its nodes to its versions of the Class Skills and Weapon Skills
+  tabs, also together with More RPG Classes. See [Skill tree](Skill-Tree).
 - **Other Spell Engine addons**: their lightning damage (`spell_power:lightning`) can shock with your Shock Chance and
   is increased by Shocked.
 - **Gearscope**: knows the Lightning school.

@@ -139,4 +139,6 @@ Like the Frost Elemental of Wizards, it stays for its full time when you die, lo
 Stormcaller has more spell files: the spells of items (Ball Lightning and Skyfall of the Stormbringer Staff, Stored
 Charge, the relics Ball Lightning, Static Lodestone and Storm Orb, see [[Equipment]] and
 [Jewelry and relics](Jewelry-and-Relics)), the set bonuses (`fulgurite_chain_lightning`, `stormweave_thunderstorm`)
-and the skill tree nodes (see [Skill tree](Skill-Tree)). 45 spell files in total, all in `data/stormcaller/spell/`.
+and the skill tree nodes, including the three Lightning Bolt nodes of the Weapon Skills tab (`weapon_lightning_root`,
+`weapon_lightning_jump`, `weapon_lightning_burst`, see [Skill tree](Skill-Tree)). 48 spell files in total, all in
+`data/stormcaller/spell/`.

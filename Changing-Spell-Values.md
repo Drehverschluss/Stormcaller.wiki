@@ -43,7 +43,7 @@ works for every world without a datapack per world.
   state. After an update, compare your copy with the new file.
 - The ids of the spells: `spark`, `lightning_bolt`, `chain_lightning`, `lightning_nova`, `static_shield`,
   `lightning_strike`, `thunderstorm`, `storm_elemental`. Passives and skill tree nodes have their own files (see the
-  list in the jar).
+  list in the jar), for example `weapon_lightning_burst` for Static Burst.
 
 ## The important fields
 
