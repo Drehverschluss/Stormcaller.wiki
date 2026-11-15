@@ -70,6 +70,17 @@ Packs can add more.
 
 **Players** are slowed like bosses too, not stunned (option `stun_players`).
 
+### Stun pause
+
+After a stun from a shock ends, the **same target can't be stunned by shocks again for 2 s** (option
+`stun_pause_seconds`, 0 turns the pause off). Shocks in that time still give stages of Shocked, but no stun, and they
+don't make a running stun longer. The pause is stored on the target, so it counts for all players together.
+**Lightning Nova** always stuns, also during the pause, and the pause starts again after its stun. Stuns from other mods
+or commands are not changed and don't start the pause.
+
+This keeps big single enemies from being locked down: on tier 4 a normal enemy with a lot of health was stunned about
+40 % of the time before 0.3.0, now at most 0.5 / (0.5 + 2) = 20 % with the default values.
+
 Targets in `#stormcaller:shock_immune` get nothing at all: no stage, no stun, no slow. The tag is empty by default.
 
 ### Looks
@@ -90,6 +101,7 @@ All numbers are in `stormcaller-server.toml`, section `[shock]`:
 |---|---|---|
 | `stun_seconds` | 0.5 | Stun of a shock on normal targets |
 | `nova_stun_seconds` | 1.5 | Stun of Lightning Nova on normal targets |
+| `stun_pause_seconds` | 2.0 | After a stun ends, shocks can't stun the same target again for this long; 0 = no pause |
 | `stun_players` | false | true: players are stunned like normal targets; false: slowed like bosses |
 | `shocked_damage_per_stage` | 0.05 | Extra lightning damage taken per stage of Shocked |
 | `shocked_max_stages` | 5 | Highest stage of Shocked |

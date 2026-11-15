@@ -21,7 +21,7 @@ your Shock Chance is added to it (see [[Shock]]).
 | Thunderstorm | 4 | Tome | instant | 24 s | 32 | 0.28 per hit | 25 % | Cloud for 6 s, strikes up to 3 random enemies beneath it every second |
 | Storm Elemental | 4 | Tome | instant | 30 s | 16 | through its Lightning Bolt | 15 % (its bolt) | Summon for 30 s that fights at your side |
 
-![Tome of Lightning](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/03-zauberbuch.png)
+![Tome of Lightning](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/03-zauberbuch.png)
 
 ## Costs
 
@@ -38,7 +38,7 @@ your Shock Chance is added to it (see [[Shock]]).
 | 3 | Static Shield, Lightning Strike; Ball Lightning of the Stormbringer Staff | 10 |
 | 4 | Thunderstorm, Storm Elemental | 14 |
 
-![Mana in the tooltip](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/tooltip-wand-lightning-mana.png)
+![Mana in the tooltip](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/tooltip-wand-lightning-mana.png)
 
 The Storm Orb, all passives (Skyfall, Stored Charge, Ball Lightning of the relic, Static Lodestone, the skill tree
 passives), the hits of the Ball Lightning and the spells of the Storm Elemental cost nothing. The Ball Lightning of the
@@ -67,7 +67,7 @@ The **Fulgurite Robe** set bonus adds one more jump and 10 % damage (see [[Equip
 Discharges lightning around you: all enemies within 6 blocks (half that height) take 0.475, are knocked back and are
 **always shocked**. Normal enemies are stunned for 1.5 s, bosses are slowed instead (see [[Shock]]). Cooldown 10 s.
 
-![Lightning Nova](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/04-lightning-nova.png)
+![Lightning Nova](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/04-lightning-nova.png)
 
 ## Static Shield (tier 3)
 
@@ -85,7 +85,7 @@ Instant cast, cooldown 30 s.
 Calls a bolt from 16 blocks above down onto the target. Every enemy within 3 blocks of the impact takes the full 0.95
 and rolls a 50 % shock chance. Tighter and harder than the Fire Meteor of Wizards. Cooldown 10 s.
 
-![Lightning Strike](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/05-lightning-strike.png)
+![Lightning Strike](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/05-lightning-strike.png)
 
 ## Thunderstorm (tier 4)
 
@@ -98,7 +98,7 @@ The limit of 3 targets is the marker `stormcaller:max_targets/3` in the spell fi
 [Changing spell values](Changing-Spell-Values). The **Stormweave Robe** set bonus makes the storm 2 s longer and its
 radius 1 block larger.
 
-![Thunderstorm](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/06-thunderstorm.png)
+![Thunderstorm](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/06-thunderstorm.png)
 
 ## Storm Elemental (tier 4)
 

@@ -46,6 +46,14 @@ On purpose: every second the cloud strikes up to 3 enemies beneath it, picked at
 every second, with the shock stacking on top, it was too strong against large groups. With 3 or fewer enemies all of
 them are hit. Packs can change the number, see [Changing spell values](Changing-Spell-Values).
 
+**The robes look different since 0.3.0. Can I get the old look back?**
+Yes. Turn on the built-in resource pack **Stormcaller_Original_Armor** in *Options → Resource Packs*. It only changes
+your own client, servers need nothing. See [Robe look](Equipment#robe-look).
+
+**Why can't I stun the same enemy again right away?**
+Since 0.3.0 there is a short pause of 2 s after a stun from a shock before shocks can stun the same target again, so big
+enemies don't get locked down. Lightning Nova always stuns. See [Stun pause](Shock#stun-pause).
+
 **Why don't I see my armor trim on the robes?**
 The robes have their own models, and the vanilla trim patterns do not fit on them. A trim can still be applied and is
 listed in the tooltip, but it is not drawn.

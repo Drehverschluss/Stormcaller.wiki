@@ -3,7 +3,7 @@
 **Only with [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree)** (it brings
 Pufferfish's Skills). Stormcaller then adds its own tab **"Stormcaller"**. Without Skill Tree there is no tab.
 
-![Skill tree](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/09-skilltree.png)
+![Skill tree](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/09-skilltree.png)
 
 ## Layout
 
@@ -27,7 +27,7 @@ Pufferfish's Skills). Stormcaller then adds its own tab **"Stormcaller"**. Witho
 | Passive 3 | Eye of the Storm | Storm Ward |
 | Tier 4 spell | Improved Thunderstorm, then Static Rain or Rolling Thunder | Improved Storm Elemental, then Twin Storms or Chain Conductor |
 
-![Skill tree](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/skill-tree.png)
+![Skill tree](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/skill-tree.png)
 
 ## Passives
 

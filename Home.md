@@ -1,4 +1,4 @@
-![Stormcaller](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/00-banner.png)
+![Stormcaller](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/00-banner.png)
 
 # Stormcaller (RPG Series Plus)
 
@@ -19,7 +19,7 @@ wands, staves and a spell book. Minecraft 1.21.1, NeoForge.
 - **Equipment**: Lightning Robe (tier 2), Netherite Lightning Robe (tier 3), two tier 4 sets with set bonuses
   (Fulgurite and Stormweave), wands, staves, the Amber Lightning Staff with its passive Stored Charge and the unique
   Stormbringer Staff with Ball Lightning and Skyfall. The Wizard Robe and the Wizard Staff of Wizards get lightning power
-  too. See [[Equipment]].
+  too. Since 0.3.0 the robes have a new look; the old one is a built-in resource pack. See [[Equipment]].
 - **Jewelry and relics** (with Curios API): two unique ring and amulet pairs and three relics. See
   [Jewelry and relics](Jewelry-and-Relics).
 - **Skill tree** (with Skill Tree (RPG Series)): a Stormcaller tab with 28 nodes. See [Skill tree](Skill-Tree).
@@ -60,7 +60,7 @@ Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Ligh
 | [Combat Roll](https://www.curseforge.com/minecraft/mc-mods/combat-roll) | The two roll passives of the skill tree | They can be taken, but never trigger (red note in the tooltip) |
 | [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) | The Amber Lightning Staff and its recipe | No Amber Lightning Staff |
 
-![Battle](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/01-kampfbild.png)
+![Battle](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/01-kampfbild.png)
 
 ## Pages
 

@@ -41,7 +41,7 @@ tab only loads with Skill Tree, and the Amber Lightning Staff only with Better E
 - **Jade** and similar: the summons and helper entities have names (Storm Elemental, Thunder Cloud, Ball Lightning,
   Static Field).
 - **Spell Engine**: Stormcaller fixes the jumps of fast projectiles with two small mixins (only for its own spells, all
-  spells with `fix_all_spells`). Area spells, jumps and the Ball Lightning follow Spell Engine's rules for who is an
+  spells with `fix_ricochet_all_spells`, see [[Configuration]]). Area spells, jumps and the Ball Lightning follow Spell Engine's rules for who is an
   enemy (`player_relations` in `config/spell_engine/server.json5`).
 
 ## Shaders

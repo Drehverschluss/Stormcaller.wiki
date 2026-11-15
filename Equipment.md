@@ -1,6 +1,6 @@
 # Equipment
 
-![Equipment](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/07-ausruestung.png)
+![Equipment](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/07-ausruestung.png)
 
 ## Robes
 
@@ -25,10 +25,39 @@
   changed in `config/stormcaller/equipment.json` (see [[Configuration]]).
 - A full set gives +100 % (tier 2), +120 % (tier 3) or +140 % (tier 4) Lightning Spell Power and 8 / 12 / 16 % Shock
   Chance.
-- Each robe has its own model with glowing details. Energize, the lightning enchantment of Spell Power, works on all
-  of them.
+- Each robe has its own model and texture, and its lightning bolts, runes or crystals glow in the dark (see
+  [Robe look](#robe-look)). Energize, the lightning enchantment of Spell Power, works on all of them.
 - **Armor trims** can be applied at the Smithing Table and are listed in the tooltip, but they are **not shown** on
   the robes: the robes use their own models, and the vanilla trim patterns do not fit on them.
+
+### Robe look
+
+Since 0.3.0 the robes have a new default look in the style of the Wizards robes. I made the models and textures myself
+from scratch, no files from other mods are used.
+
+- **Lightning Robe** (tier 2) and **Netherite Lightning Robe** (tier 3): storm violet with a pointed wizard hat and
+  yellow-white lightning bolts; tier 3 has the same shape with netherite grey.
+- **Fulgurite Robe**: lightning yellow and storm anthracite with a crystal-crowned hat.
+- **Stormweave Robe**: storm grey with silver trims, a cloud wreath around the hat, a small blue rune and calmer
+  shoulders.
+- Both tier 4 hats bend backwards. Only the bolts, runes and crystals glow, tier 4 a little more.
+
+#### The original look (resource pack)
+
+The look of 0.1 and 0.2 is still in the mod as the built-in resource pack **Stormcaller_Original_Armor** ("The original
+Stormcaller robes from 0.1/0.2"). It brings back the old models, textures, glow and item icons of all four robes.
+
+- **Turn it on:** *Options → Resource Packs*, move **Stormcaller_Original_Armor** to the right, *Done*. It works right
+  away, no restart needed. Turn it off the same way.
+- **Client only:** every player sees all robes, also those of other players, in the look they picked. Servers need
+  nothing, the pack is not used there.
+- **Modpacks:** to turn it on by default, add the pack id
+  `mod/stormcaller:resourcepacks/stormcaller_original_armor` to `resourcePacks` in `options.txt` (or your default
+  options mod), for example
+  `resourcePacks:["vanilla","mod_resources","mod/stormcaller:resourcepacks/stormcaller_original_armor"]`.
+- Values, recipes and item ids are the same in both looks. Robes you already have just change their look.
+
+![New default look and original look](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/11-vorher-nachher.png)
 
 ### Tier 4 sets
 
@@ -37,7 +66,7 @@
 | Fulgurite Robe | +10 % Lightning Spell Power | Chain Lightning jumps to 1 more target and deals 10 % more damage |
 | Stormweave Robe | +5 % Shock Chance | Thunderstorm lasts 2 s longer (8 s) and its radius grows by 1 block (5) |
 
-![Fulgurite Robe](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/tooltip-fulgurite-robe.png)
+![Fulgurite Robe](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/tooltip-fulgurite-robe.png)
 
 ### Making the tier 4 robes
 
@@ -69,7 +98,7 @@ materials of the RPG Series drop. See [Loot, trades and advancements](Loot-Trade
 - Like Wizards, there is **no tier 4 wand**. The tier 4 weapon is a staff.
 - Weapon values are in `config/stormcaller/equipment.json`.
 
-![Lightning Staff](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/tooltip-staff-lightning.png)
+![Lightning Staff](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/tooltip-staff-lightning.png)
 
 ### Amber Lightning Staff
 
@@ -131,7 +160,7 @@ passive **Skyfall**.
 a 25 % chance to call a bolt from the sky onto it. The bolt deals 0.4 × Lightning Spell Power to enemies within 2 blocks
 and has a 50 % shock chance. Cooldown 4 s.
 
-![Stormbringer Staff](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/tooltip-stormbringer-staff.png)
+![Stormbringer Staff](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/tooltip-stormbringer-staff.png)
 
 ## Other items
 

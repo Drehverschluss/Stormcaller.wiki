@@ -1,6 +1,6 @@
 # Jewelry and relics
 
-![Jewelry and relics](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/08-schmuck-relikte.png)
+![Jewelry and relics](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/08-schmuck-relikte.png)
 
 Lightning players get the same kind of rings, amulets and relics as the other schools. They fill the gaps next to
 Jewelry (RPG Series) and Relics (RPG Series); none of these mods is needed.
@@ -24,7 +24,7 @@ registered at all, and Stormcaller loads without them. Accessories works too, th
 
 Two unique pairs: **Stormheart** for speed, **Thunderstrike** for impact. Values in `config/stormcaller/trinkets.json`.
 
-![Stormheart Signet](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/tooltip-stormheart-signet.png)
+![Stormheart Signet](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/tooltip-stormheart-signet.png)
 
 ## Relics
 
@@ -42,7 +42,7 @@ Two unique pairs: **Stormheart** for speed, **Thunderstrike** for impact. Values
   like the orbs of Relics.
 - Relics on cooldown cannot be taken off, like those of Relics.
 
-![Storm Orb](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/tooltip-storm-orb.png)
+![Storm Orb](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/tooltip-storm-orb.png)
 
 ### Ball Lightning
 
@@ -63,7 +63,7 @@ The passive of the Caged Ball Lightning:
 Movement, lifetime, pulse, range, target count and spawn distance are in `config/stormcaller/trinkets.json`; chance,
 cooldown, damage and shock chance are in the spell files.
 
-![Caged Ball Lightning](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/tooltip-caged-ball-lightning.png)
+![Caged Ball Lightning](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/tooltip-caged-ball-lightning.png)
 
 ## Where to find them
 

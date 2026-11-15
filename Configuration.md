@@ -48,6 +48,7 @@ See [[Shock]] for how it works.
 |---|---|---|---|
 | `stun_seconds` | 0.5 | 0 – 60 | Stun of a shock on normal targets, in seconds |
 | `nova_stun_seconds` | 1.5 | 0 – 60 | Stun of Lightning Nova on normal targets (it always shocks) |
+| `stun_pause_seconds` | 2.0 | 0 – 30 | After a stun from a shock ends, shocks can't stun the same target again for this long (stages of Shocked still stack). Lightning Nova always stuns and starts the pause again. 0 = no pause |
 | `stun_players` | false | | true: players are stunned like normal targets. false: players are slowed like bosses. They get the stages of Shocked either way |
 | `shocked_damage_per_stage` | 0.05 | 0 – 10 | Shocked: extra lightning damage taken per stage (0.05 = +5 %). Other damage types are not changed |
 | `shocked_max_stages` | 5 | 1 – 255 | Shocked: highest stage |
@@ -66,7 +67,20 @@ next target around the enemy that was hit, not around the projectile. It always 
 
 | Option | Default | Meaning |
 |---|---|---|
-| `fix_all_spells` | false | Apply the fix to the projectiles of all spells, also those of other mods |
+| `fix_ricochet_all_spells` | false | Apply the fix to the projectiles of all spells, also those of other mods |
+
+**Renamed in 0.3.0:** up to 0.2.0 this key was called `fix_all_spells`. An existing value is carried over automatically
+on the first start (one line in the log), afterwards only the new name is in the file.
+
+**For modpack makers:** to fix the ricochet bug of Spell Engine for all spells, for example the Frostbolt of Wizards (then
+3 hits instead of 1–2), set this in `config/stormcaller-server.toml`:
+
+```toml
+[ricochet]
+fix_ricochet_all_spells = true
+```
+
+If your pack or a guide still uses `fix_all_spells`, please change it to the new name.
 
 ### `[trades]`
 

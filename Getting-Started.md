@@ -1,6 +1,6 @@
 # Getting started
 
-![Getting started](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/02-getting-started.png)
+![Getting started](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/02-getting-started.png)
 
 ## Tier 1: Wizard Robe and Wizard Staff
 
@@ -30,13 +30,13 @@ All recipes use vanilla items (only the Amber Lightning Staff needs Better End).
 | Lightning Robe | Wool and Copper Ingots in the shape of the armor piece (hat, top, bottom, boots) |
 | Lightning Rune | Cobblestone (any stone tool material) + Copper Ingot → 2 runes, + Lightning Rod → 4 runes (shapeless) |
 
-![Lightning Wand](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/recipe-wand-lightning.png)
-![Lightning Staff](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/recipe-staff-lightning.png)
+![Lightning Wand](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/recipe-wand-lightning.png)
+![Lightning Staff](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/recipe-staff-lightning.png)
 
-![Lightning Robe Top](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/recipe-lightning-robe-chest.png)
+![Lightning Robe Top](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/recipe-lightning-robe-chest.png)
 
-![Lightning Rune](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/recipe-lightning-rune-small.png)
-![Lightning Rune](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/recipe-lightning-rune-medium.png)
+![Lightning Rune](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/recipe-lightning-rune-small.png)
+![Lightning Rune](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/recipe-lightning-rune-medium.png)
 
 - The **Lightning Rune** (`runes:lightning_stone`) comes from the Runes mod, which has no recipe for it. Stormcaller adds
   four: by hand (2 or 4 runes) and at the Rune Crafting Altar of Runes (8 or 16 runes). Without RunelessRPG every
@@ -50,7 +50,7 @@ All recipes use vanilla items (only the Amber Lightning Staff needs Better End).
 Create a **Tome of Lightning** at the **Spell Binding Table** of Spell Engine, just like the books of the other schools.
 Then bind its spells there, one at a time. Each spell needs levels and Lapis Lazuli; the higher the tier, the more.
 
-![Spell Binding Table](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/spell-binding-table.png)
+![Spell Binding Table](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/spell-binding-table.png)
 
 | Tier | Spells in the tome |
 |---|---|
@@ -63,7 +63,7 @@ Then bind its spells there, one at a time. Each spell needs levels and Lapis Laz
 - **Lightning Spell Scrolls** with the same spells drop as loot (see
   [Loot, trades and advancements](Loot-Trades-and-Advancements)).
 
-![Tome of Lightning](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/03-zauberbuch.png)
+![Tome of Lightning](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/03-zauberbuch.png)
 
 ## Recipe book
 

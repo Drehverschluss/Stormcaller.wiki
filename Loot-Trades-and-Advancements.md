@@ -1,6 +1,6 @@
 # Loot, trades and advancements
 
-![Loot and trades](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/10-loot-haendler.png)
+![Loot and trades](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/10-loot-haendler.png)
 
 ## Loot
 
@@ -72,7 +72,7 @@ offers:
 | 2 (Apprentice) | Lightning Wand for 18 Emeralds |
 | 5 (Master) | Enchanted Lightning Staff for about 45 to 59 Emeralds |
 
-![Wizard Merchant](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/wiki/wizard-merchant.png)
+![Wizard Merchant](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/wiki/wizard-merchant.png)
 
 - Like Wizards, there are no robes for sale.
 - A merchant picks 2 offers per level from all schools, so each school's offers become a bit rarer.
