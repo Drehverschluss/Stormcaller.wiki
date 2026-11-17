@@ -100,9 +100,9 @@ above the Fire and Frost staves and use the points of the Weapon Skills tab (at 
 | **Arc Jump** (choice) | Lightning Bolt jumps to 1 more target |
 | **Static Burst** (choice) | Every Lightning Bolt hit discharges into the other enemies within 1.5 blocks of the target, for 0.15 × Lightning Spell Power each |
 
-- **Arc Jump** is the pick against spread-out groups (in my tests about +33 to +43 % damage against 10 spread-out
+- **Arc Jump** is the pick against spread-out groups (in my tests about +35 to +45 % damage against 10 spread-out
   targets, as much as the extra Frostbolt bounce of Skill Tree with the ricochet fix).
-- **Static Burst** is the pick against tight groups (about +38 % against 3 close targets). It deals the same damage up
+- **Static Burst** is the pick against tight groups (about +35 to +40 % against 3 close targets). It deals the same damage up
   to the edge of the 1.5 blocks and never hits the target of the bolt itself. It has no shock chance of its own; like any
   lightning damage it can still shock with your Shock Chance (see [[Shock]]). Against enemies that stand further apart
   it does nothing.

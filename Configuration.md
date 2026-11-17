@@ -62,7 +62,9 @@ See [[Shock]] for how it works.
 
 Spell Engine moves a projectile a full step right after it jumps to the next target, without a hit check, so fast
 projectiles fly through that target. Stormcaller's fix keeps the projectile in place for that one tick and searches the
-next target around the enemy that was hit, not around the projectile. It always applies to the spells in
+next target around the enemy that was hit, not around the projectile. Since 0.4.1 its hit check also skips the enemies
+it has already hit: before, an enemy hit earlier could stand in the way and hide the next target, and a fast bolt flew
+past it (Lightning Bolt hit only 2 of 3 enemies standing close together). It always applies to the spells in
 `#stormcaller:fx/ricochet_fix` (Spark, Lightning Bolt, Chain Lightning).
 
 | Option | Default | Meaning |

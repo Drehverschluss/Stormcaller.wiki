@@ -52,7 +52,9 @@ enemy within 6 blocks. Each hit deals 0.57 × Lightning Spell Power and has a 10
 ## Lightning Bolt (tier 1)
 
 Cast with every lightning staff and with the Wizard Staff of Wizards (see [Getting started](Getting-Started)). A very
-fast bolt (speed 3) that jumps to 2 more enemies within 7 blocks: 0.76 per hit, 15 % shock chance.
+fast bolt (speed 3) that jumps to 2 more enemies within 7 blocks: 0.76 per hit, 15 % shock chance. Thanks to the
+ricochet fix (see [[Configuration]]) every jump lands, also in tight groups (before 0.4.1 it often hit only 2 of 3
+enemies standing close together).
 
 ## Chain Lightning (tier 2)
 
