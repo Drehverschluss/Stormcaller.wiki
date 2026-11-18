@@ -27,6 +27,8 @@ cast time, cooldown, range, jumps, radius, duration, shock chance and everything
 }
 ```
 
+On [Forge 1.20.1](Forge-1.20.1) the `pack_format` is 15; the spell folder and the spell files are the same.
+
 3. Leave the world and join it again (singleplayer), or restart the server.
 
 **For modpacks:** put the file into `kubejs/data/stormcaller/spell/thunderstorm.json` (with KubeJS installed). That
@@ -263,7 +265,7 @@ The line "Shock chance: …" or "Always shocks." is added to every spell with a 
 
 ## Mana costs
 
-The mana cost with RunelessRPG comes from the spell's `tier` and RunelessRPG's tier table (4 / 5 / 7 / 10 / 14 for tier
+Only on 1.21.1, RunelessRPG does not exist for Forge 1.20.1. The mana cost with RunelessRPG comes from the spell's `tier` and RunelessRPG's tier table (4 / 5 / 7 / 10 / 14 for tier
 0 to 4). To change it, change the tier table in RunelessRPG's server config or give single spells their own cost with
 RunelessRPG's datapack, see its wiki page
 [Datapacks and tags](https://github.com/Drehverschluss/RunelessRPG/wiki/Datapacks-and-Tags).

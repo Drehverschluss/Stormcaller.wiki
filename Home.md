@@ -6,6 +6,9 @@ Stormcaller adds **Lightning as a fourth school of magic** to Wizards (RPG Serie
 bolts that jump from enemy to enemy, strikes from the sky, a storm cloud, a storm elemental, robes from tier 2 to 4,
 wands, staves and a spell book. Minecraft 1.21.1, NeoForge.
 
+There is also a version for **Forge 1.20.1** with the same content (bug fixes only). What is different there is on the
+page [Forge 1.20.1](Forge-1.20.1).
+
 > Stormcaller is an unofficial addon for **[Wizards (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/wizards)**
 > by Daedelus. It is built on Spell Engine and follows the style of the RPG Series, but it is not made by or affiliated
 > with the original author.
@@ -43,14 +46,15 @@ wands, staves and a spell book. Minecraft 1.21.1, NeoForge.
 | [Spell Power Attributes](https://www.curseforge.com/minecraft/mc-mods/spell-power) | 1.6.0 or newer (needed by Spell Engine anyway) |
 | [Armor Model API](https://www.curseforge.com/minecraft/mc-mods/armor-model-api) | 1.1.0 or newer (needed by Wizards anyway) |
 
-Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Lightning Rune.
+Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Lightning Rune (on Forge 1.20.1 always,
+there is no RunelessRPG for 1.20.1).
 
 ### Recommended
 
 | Mod | What it adds |
 |---|---|
 | [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) | Proper weapon mechanics for the wands and staves |
-| [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg) | Cast with mana instead of runes. The lightning spells cost mana by their tier, like the Wizards spells |
+| [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg) | Cast with mana instead of runes. The lightning spells cost mana by their tier, like the Wizards spells (1.21.1 only) |
 
 ### Optional
 
@@ -59,7 +63,7 @@ Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Ligh
 | [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) | Rings, amulets and relics (Accessories works too, through a Curios compatibility layer) | The jewelry and relic items do not exist |
 | [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) | Stormcaller as a class in the Class Skills tab, Lightning Bolt nodes in the Weapon Skills tab | No Stormcaller nodes |
 | [Combat Roll](https://www.curseforge.com/minecraft/mc-mods/combat-roll) | The two roll passives of the skill tree | They can be taken, but never trigger (red note in the tooltip) |
-| [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) | The Amber Lightning Staff and its recipe | No Amber Lightning Staff |
+| [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) (Forge 1.20.1: [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge)) | The Amber Lightning Staff and its recipe | No Amber Lightning Staff |
 
 ![Battle](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/01-kampfbild.png)
 
@@ -77,5 +81,6 @@ Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Ligh
 | [[Configuration]] | All config files and options |
 | [Changing spell values](Changing-Spell-Values) | Spell values with a datapack, shock and target markers |
 | [[Compatibility]] | Tested versions, other mods, shaders, servers |
+| [Forge 1.20.1](Forge-1.20.1) | The version for Forge 1.20.1: versions and differences |
 | [[FAQ]] | Common questions |
 | [[Credits]] | Dependencies and license |

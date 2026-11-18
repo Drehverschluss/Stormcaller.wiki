@@ -29,6 +29,7 @@ your Shock Chance is added to it (see [[Shock]]).
   cost their runes. See [Getting started](Getting-Started) for the rune recipes.
 - **With [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg)** they cost mana by their tier,
   like the Wizards spells. No rune is needed and none is used; the tooltip shows the mana cost instead of the rune.
+  RunelessRPG only exists for 1.21.1; on [Forge 1.20.1](Forge-1.20.1) the spells always cost runes.
 
 | Tier | Spells | Mana (RunelessRPG defaults) |
 |---|---|---|

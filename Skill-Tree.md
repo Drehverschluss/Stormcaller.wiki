@@ -192,7 +192,8 @@ together. Effects that are running end with their duration.
 - **Values of the Lightning Bolt nodes:** the spell files `data/stormcaller/spell/weapon_lightning_root.json`,
   `weapon_lightning_jump.json` and `weapon_lightning_burst.json` (see [Changing spell values](Changing-Spell-Values)).
 - Both layout files are in the built-in datapack `resourcepacks/skill_tree`, which only loads with Skill Tree. Replace
-  them with a datapack or KubeJS; they are read on every load and `/reload`.
+  them with a datapack or KubeJS; they are read on every load and `/reload`. (Datapack id on Forge 1.20.1:
+  `builtin/stormcaller_skill_tab`, see [Forge 1.20.1](Forge-1.20.1).)
 - The separate tab is in the same datapack, under `data/stormcaller/puffish_skills/categories/stormcaller/`. Datapacks and
   KubeJS can replace single files there.
 - A pack that changes the Class Skills or Weapon Skills tab still gets the Stormcaller nodes, as long as the result is

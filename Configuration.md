@@ -21,6 +21,8 @@ jumps, shock chance …) are not in a config; they live in the spell files and a
   clients the same files, otherwise their tooltips show other numbers than the server uses (and with `tweaks.json` the
   item lists would not match).
 - JSON has no comments, so all fields are explained below. A file that is missing is written again with the defaults.
+- On [Forge 1.20.1](Forge-1.20.1) `stormcaller-server.toml` is in the `serverconfig` folder of each world, and the JSON
+  files use other names for the operations. Keys and defaults are the same.
 
 ## `stormcaller-server.toml`
 
@@ -182,9 +184,10 @@ the value to 10 or delete the entry to get the new default).
 | `head`, `chest`, `legs`, `feet` | Per piece: `armor` (armor points) and `attributes` (list like above) |
 
 Operations: `ADD_VALUE` adds a flat amount (+5 Lightning Spell Power), `ADD_MULTIPLIED_BASE` a share of the base
-(0.25 = +25 %), `ADD_MULTIPLIED_TOTAL` multiplies the total.
+(0.25 = +25 %), `ADD_MULTIPLIED_TOTAL` multiplies the total. On Forge 1.20.1 they are called `ADDITION`,
+`MULTIPLY_BASE` and `MULTIPLY_TOTAL`.
 
-Example: the Lightning Robe hat with mana from RunelessRPG added.
+Example: the Lightning Robe hat with mana from RunelessRPG added (1.21.1 only).
 
 ```json
 "head": {

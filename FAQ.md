@@ -1,14 +1,20 @@
 # FAQ
 
+**Is there a version for Minecraft 1.20.1, Forge, NeoForge 1.20.1 or Fabric?**
+There is a version for **Forge 1.20.1**, on the same CurseForge page (files marked 1.20.1). It has the same content as
+0.4.1 and gets bug fixes only; new features come to the 1.21.1 version. NeoForge 1.20.1 is not supported, use Forge
+there. There is no Fabric version. See [Forge 1.20.1](Forge-1.20.1).
+
 **My lightning spells cost runes. Where do I get them?**
 Without RunelessRPG every lightning spell costs one Lightning Rune, like the Wizards spells cost theirs. Stormcaller adds
 the recipes the Runes mod is missing: Cobblestone + Copper Ingot (2 runes) or + Lightning Rod (4 runes), more at the Rune
 Crafting Altar. The Wizard Merchant sells 8 runes for 2 Emeralds. Or install
 [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg): then the spells cost mana by their tier and no
-runes at all. See [Getting started](Getting-Started).
+runes at all (1.21.1 only; on Forge 1.20.1 the spells always cost runes). See [Getting started](Getting-Started).
 
 **I can't find the Amber Lightning Staff.**
-It needs [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge), like the tier 4 staves of
+It needs [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) (on Forge 1.20.1
+[BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge)), like the tier 4 staves of
 Wizards. Without Better End it does not exist (not in the creative tab, not in JEI). With Better End it is crafted from
 Amber Gems, Aeternium Ingots and a Lightning Rod, or found in tier 4 loot. A pack without Better End can register it
 anyway with `ignore_items_required_mods` in `config/stormcaller/tweaks.json`. See [[Equipment]].

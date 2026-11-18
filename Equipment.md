@@ -107,7 +107,9 @@ The tier 4 staff, made like the tier 4 staves of Wizards from Better End materia
 the loot tag `#rpg_series:loot_tier/tier_4_weapons`.
 
 - **Only with [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge).** Without it the staff is
-  not registered at all.
+  not registered at all. On Forge 1.20.1 it needs
+  [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge), the Forge port with the same
+  items.
 - `ignore_items_required_mods: true` in `config/stormcaller/tweaks.json` registers it anyway (without a recipe, then it
   only comes from loot and commands). Server and client need the same value; it needs a restart.
 

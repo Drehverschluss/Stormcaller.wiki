@@ -21,7 +21,7 @@ You can start with the tier 1 gear of Wizards. Stormcaller gives it lightning po
 
 ## First recipes
 
-All recipes use vanilla items (only the Amber Lightning Staff needs Better End).
+All recipes use vanilla items (only the Amber Lightning Staff needs Better End, on Forge 1.20.1 BetterEnd: Before Dawn).
 
 | Item | Recipe |
 |---|---|
@@ -40,7 +40,7 @@ All recipes use vanilla items (only the Amber Lightning Staff needs Better End).
 
 - The **Lightning Rune** (`runes:lightning_stone`) comes from the Runes mod, which has no recipe for it. Stormcaller adds
   four: by hand (2 or 4 runes) and at the Rune Crafting Altar of Runes (8 or 16 runes). Without RunelessRPG every
-  lightning spell costs one rune.
+  lightning spell costs one rune (on Forge 1.20.1 always, RunelessRPG only exists for 1.21.1).
 - Robes and weapons can be smelted back like the Wizards gear: robes and the staff give a Copper Ingot, the wand an
   Iron Nugget, the Netherite versions Netherite Scrap.
 - Netherite versions (tier 3) and the tier 4 robes are made at the Smithing Table, see [[Equipment]].

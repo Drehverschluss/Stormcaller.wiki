@@ -1,5 +1,7 @@
 # Compatibility
 
+The tables on this page are for NeoForge 1.21.1. For Forge 1.20.1 see the section [Forge 1.20.1](#forge-1201) below.
+
 ## Required
 
 | Mod | Version | Note |
@@ -41,7 +43,7 @@ nodes only load with Skill Tree, and the Amber Lightning Staff only with Better 
 - **Other Spell Engine addons**: their lightning damage (`spell_power:lightning`) can shock with your Shock Chance and
   is increased by Shocked.
 - **Gearscope**: knows the Lightning school.
-- **LambDynamicLights**: the Ball Lightning gives off light.
+- **LambDynamicLights**: the Ball Lightning gives off light (1.21.1 only, there is no such mod for Forge 1.20.1).
 - **Jade** and similar: the summons and helper entities have names (Storm Elemental, Thunder Cloud, Ball Lightning,
   Static Field).
 - **Spell Engine**: Stormcaller fixes the jumps of fast projectiles with two small mixins (only for its own spells, all
@@ -52,7 +54,8 @@ nodes only load with Skill Tree, and the Amber Lightning Staff only with Better 
 
 The storm cloud and the Storm Elemental are drawn with own render code. With an Iris shader pack they switch to a solid
 look that works with shaders (detected automatically, Iris is not needed). Tested with **Complementary** (Unbound) and
-**Euphoria Patches**; other shader packs are not tested. Without shaders nothing changes.
+**Euphoria Patches**; other shader packs are not tested. Without shaders nothing changes. On Forge 1.20.1 the same works
+with **Oculus** (tested with Complementary Unbound).
 
 ## Multiplayer and servers
 
@@ -62,3 +65,10 @@ look that works with shaders (detected automatically, Iris is not needed). Teste
   `config/stormcaller/` are not sent; keep them equal on server and clients (see [[Configuration]]).
 - The Storm Elemental and the storm cloud stay for their full time when their owner dies, logs out or changes dimension,
   like the Frost Elemental and the Fire Wall of Wizards. The Ball Lightning ends right away.
+
+## Forge 1.20.1
+
+There is a version for Forge 1.20.1 with the same content, tested with Forge 47.4.28, Spell Engine 1.10.10, Wizards
+3.1.3, Curios API 5.14.1, Skill Tree 1.6.2, Combat Roll 1.3.3, Better Combat 1.9.0 and BetterEnd: Before Dawn 20.0.13.
+The tested versions of all mods, what is different and the other paths for pack makers are on the page
+[Forge 1.20.1](Forge-1.20.1). NeoForge 1.20.1 is not supported.
