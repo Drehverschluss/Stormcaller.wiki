@@ -39,7 +39,8 @@ nodes only load with Skill Tree, and the Amber Lightning Staff only with Better 
   tab. With `mode = "auto"` or `"own_tab"` Stormcaller keeps its separate tab, locked against the class tab. See
   [Skill tree](Skill-Tree).
 - **Samurai RPG Class** (tested 1.0.4): Stormcaller adds its nodes to its versions of the Class Skills and Weapon Skills
-  tabs, also together with More RPG Classes. See [Skill tree](Skill-Tree).
+  tabs, also together with More RPG Classes. See [Skill tree](Skill-Tree). On Forge 1.20.1 Samurai needs Armory (RPG
+  Series), see [Forge 1.20.1](Forge-1.20.1#versions).
 - **Other Spell Engine addons**: their lightning damage (`spell_power:lightning`) can shock with your Shock Chance and
   is increased by Shocked.
 - **Gearscope**: knows the Lightning school.

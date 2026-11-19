@@ -33,7 +33,14 @@ The versions I tested with. The required ones are the lower limits in the mod fi
 
 Also tested together with Archers, Paladins, Rogues, Berserker (RPG Series), Ranged Weapon API and JEI.
 
-Not tested on 1.20.1: Accessories (with its Curios layer) and Samurai RPG Class.
+Not tested on 1.20.1: Accessories (with its Curios layer).
+
+**Samurai RPG Class** (tested 1.0.4 for Forge 1.20.1): Stormcaller adds its nodes to Samurai's skill tree tabs, like on
+1.21.1. On 1.20.1 Samurai itself needs [Armory (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/armory-rpg-series):
+without Armory the world fails to load ("Failed to load registries", with `samurai_rpg:equipment_set/black_oni.json`
+and `crimson_moon.json` in the log). Samurai only adds its Black Oni and Crimson Moon armor when Armory is installed,
+but always ships their equipment sets, and Spell Engine on 1.20.1 can't load a set with missing items. This is not
+caused by Stormcaller.
 
 **Client and server need the same Stormcaller version.**
 
