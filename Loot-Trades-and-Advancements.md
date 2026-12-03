@@ -17,10 +17,10 @@ So lightning items drop wherever the gear of the other schools of that tier drop
 | `#rpg_series:loot_tier/tier_4_weapons` | Amber Lightning Staff (with Better End) |
 | `#rpg_series:loot_tier/tier_5_weapons` | Stormbringer Staff |
 | `#rpg_series:loot_tier/tier_5_armors` | Stormbringer Upgrade, Stormbringer's Lost Crystal, Stormbringer's Forgotten Crystal |
-| `#rpg_series:loot_tier/tier_4_accessories` | Stormheart Signet and Amulet, Thunderstrike Band and Pendant (Curios) |
-| `#rpg_series:loot_tier/tier_1_relics` | Static Lodestone (Curios) |
-| `#rpg_series:loot_tier/tier_2_relics` | Storm Orb (Curios) |
-| `#rpg_series:loot_tier/tier_3_relics` | Caged Ball Lightning (Curios) |
+| `#rpg_series:loot_tier/tier_4_accessories` | Stormheart Signet and Amulet, Thunderstrike Band and Pendant (Curios API or Trinkets) |
+| `#rpg_series:loot_tier/tier_1_relics` | Static Lodestone (Curios API or Trinkets) |
+| `#rpg_series:loot_tier/tier_2_relics` | Storm Orb (Curios API or Trinkets) |
+| `#rpg_series:loot_tier/tier_3_relics` | Caged Ball Lightning (Curios API or Trinkets) |
 | `#rpg_series:loot_theme/generic` | Stormbringer Staff, Static Lodestone, Storm Orb, Caged Ball Lightning |
 
 Some vanilla examples with the default loot config:
@@ -76,7 +76,7 @@ offers:
 
 - Like Wizards, there are no robes for sale.
 - A merchant picks 2 offers per level from all schools, so each school's offers become a bit rarer.
-- Switch: `wizard_merchant` in `stormcaller-server.toml`, section `[trades]`. It applies to offers rolled from then on;
+- Switch: `wizard_merchant` in `config/stormcaller/server.json`, section `trades`. It applies to offers rolled from then on;
   merchants keep the offers they already have.
 
 ## Advancements

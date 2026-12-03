@@ -51,10 +51,11 @@ Stormcaller robes from 0.1/0.2"). It brings back the old models, textures, glow 
   away, no restart needed. Turn it off the same way.
 - **Client only:** every player sees all robes, also those of other players, in the look they picked. Servers need
   nothing, the pack is not used there.
-- **Modpacks:** to turn it on by default, add the pack id
-  `mod/stormcaller:resourcepacks/stormcaller_original_armor` to `resourcePacks` in `options.txt` (or your default
-  options mod), for example
-  `resourcePacks:["vanilla","mod_resources","mod/stormcaller:resourcepacks/stormcaller_original_armor"]`.
+- **Modpacks:** to turn it on by default, add the pack id to `resourcePacks` in `options.txt` (or your default
+  options mod). The id depends on the loader:
+  - NeoForge: `mod/stormcaller:resourcepacks/stormcaller_original_armor`, for example
+    `resourcePacks:["vanilla","mod_resources","mod/stormcaller:resourcepacks/stormcaller_original_armor"]`.
+  - Fabric: `stormcaller:stormcaller_original_armor`.
 - Values, recipes and item ids are the same in both looks. Robes you already have just change their look.
 
 ![New default look and original look](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/11-vorher-nachher.png)
@@ -106,7 +107,8 @@ The tier 4 staff, made like the tier 4 staves of Wizards from Better End materia
 (`betterend:amber_gem`), two Aeternium Ingots (`betterend:aeternium_ingot`) and a Lightning Rod. It also drops from
 the loot tag `#rpg_series:loot_tier/tier_4_weapons`.
 
-- **Only with [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge).** Without it the staff is
+- **Only with [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge)** (NeoForge and
+  Fabric). Without it the staff is
   not registered at all. On Forge 1.20.1 it needs
   [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge), the Forge port with the same
   items.
@@ -123,10 +125,10 @@ the loot tag `#rpg_series:loot_tier/tier_4_weapons`.
 - At full charge your **next Lightning Bolt** cast with the staff discharges: it jumps to **2 more targets** (4 jumps
   instead of 2, so up to 5 hits) and **every hit shocks** (bosses are slowed instead of stunned, as always). Jumps from
   other sources (modifiers) add up. After that the charge is empty, and the hits of the discharging bolt **do not
-  charge** it: it fills only through later hits (`discharge_hits_charge = true` lets them charge again). Other spells
+  charge** it: it fills only through later hits (`"discharge_hits_charge": true` lets them charge again). Other spells
   never discharge it.
 - The whole charge fades **15 s** after the last hit that charged it, also a full one.
-- Values in `[stored_charge]` of `stormcaller-server.toml` (see [[Configuration]]), the trigger in the spell file
+- Values in section `stored_charge` of `config/stormcaller/server.json` (see [[Configuration]]), the trigger in the spell file
   `stormcaller:stored_charge`.
 
 ### Stormbringer Staff

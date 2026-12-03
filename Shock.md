@@ -95,7 +95,7 @@ Shocked targets show small lightning arcs on their body, more often and stronger
 
 ## Options
 
-All numbers are in `stormcaller-server.toml`, section `[shock]`:
+All numbers are in `config/stormcaller/server.json`, section `shock`:
 
 | Option | Default | Meaning |
 |---|---|---|

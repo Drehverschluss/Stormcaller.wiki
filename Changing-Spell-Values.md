@@ -252,20 +252,20 @@ tokens of Spell Engine (`{damage}`, `{ricochet}`, `{cloud_duration}`, `{cloud_ra
 | Token | Value |
 |---|---|
 | `{cloud_max_targets}` | Number of the `stormcaller:max_targets/<n>` marker |
-| `{nova_stun}` | `nova_stun_seconds` from `stormcaller-server.toml` |
+| `{nova_stun}` | `nova_stun_seconds` from `server.json` |
 | `{ricochet_range_add}`, `{cloud_radius_add}` | Additions of modifier spells (Long Arc, Stormweave set) |
 | `{static_rain_duration}` | Slow duration of Static Rain (skill tree) |
 | `{conductor_cooldown}` | Cooldown of Chain Lightning, used by Chain Conductor (skill tree) |
 | `{field_duration}`, `{field_radius}`, `{field_damage}`, `{field_shock}` | The ground field of Charged Ground (`charged_ground_field.json`) |
 | `{ball_duration}`, `{ball_pulse}`, `{ball_range}`, `{ball_targets}`, `{ball_cooldown}`, `{ball_zap_damage}`, `{ball_zap_shock}`, `{ball_discharge_damage}`, `{ball_discharge_shock}` | Ball Lightning (`trinkets.json` and the spells `ball_lightning_zap`, `ball_lightning_discharge`) |
-| `{ball_staff_max}` | Most staff balls at once (`[ball_lightning] max_staff_balls`). In the description of `ball_lightning_staff` the other `{ball_…}` tokens read its own helper spells `ball_lightning_staff_zap` and `ball_lightning_staff_discharge` |
-| `{charge_max}`, `{charge_ricochet}`, `{charge_decay}`, `{charge_shock}` | Stored Charge (`[stored_charge]` of `stormcaller-server.toml`) |
+| `{ball_staff_max}` | Most staff balls at once (`max_staff_balls` in section `ball_lightning` of `server.json`). In the description of `ball_lightning_staff` the other `{ball_…}` tokens read its own helper spells `ball_lightning_staff_zap` and `ball_lightning_staff_discharge` |
+| `{charge_max}`, `{charge_ricochet}`, `{charge_decay}`, `{charge_shock}` | Stored Charge (section `stored_charge` of `server.json`) |
 
 The line "Shock chance: …" or "Always shocks." is added to every spell with a shock marker.
 
 ## Mana costs
 
-Only on 1.21.1, RunelessRPG does not exist for Forge 1.20.1. The mana cost with RunelessRPG comes from the spell's `tier` and RunelessRPG's tier table (4 / 5 / 7 / 10 / 14 for tier
+Only on NeoForge 1.21.1, RunelessRPG does not exist for Fabric or Forge 1.20.1. The mana cost with RunelessRPG comes from the spell's `tier` and RunelessRPG's tier table (4 / 5 / 7 / 10 / 14 for tier
 0 to 4). To change it, change the tier table in RunelessRPG's server config or give single spells their own cost with
 RunelessRPG's datapack, see its wiki page
 [Datapacks and tags](https://github.com/Drehverschluss/RunelessRPG/wiki/Datapacks-and-Tags).

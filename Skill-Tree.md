@@ -8,7 +8,7 @@ Since 0.4.0, Stormcaller adds its nodes to the tabs of Skill Tree while they loa
 - the **Stormcaller branch** in the **Class Skills** tab, as a class next to the others,
 - three **Lightning Bolt nodes** in the **Weapon Skills** tab, like the staves of the other schools.
 
-Where the branch goes is set with `mode` in `stormcaller-server.toml` (see [[Configuration]]):
+Where the branch goes is set with `mode` in `config/stormcaller/server.json`, section `skill_tree` (see [[Configuration]]):
 
 | Mods | `mode` | Stormcaller branch | Lightning Bolt nodes |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Where the branch goes is set with `mode` in `stormcaller-server.toml` (see [[Con
 | + More RPG Classes – Skill Tree | `auto` or `own_tab` | Separate Stormcaller tab | none |
 | + Samurai RPG Class | `class_tree` or `auto` | Class Skills tab (next to the Samurai) | Weapon Skills tab (next to the katana) |
 
-`weapon_skills = false` turns the Lightning Bolt nodes off.
+`"weapon_skills": false` turns the Lightning Bolt nodes off.
 
 ## Class Skills tab
 
@@ -29,7 +29,7 @@ tab: at most **13 points**, which is exactly one path from the root to the end.
 ![Class Skills tab](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.4.0/09-skilltree-class.png)
 
 To make room, all branches of the circle are spread out evenly again and move a little further out (only their
-positions change, no ids or saved nodes). With `class_tree_layout = "gap"` the other branches stay where they are and
+positions change, no ids or saved nodes). With `"class_tree_layout": "gap"` the other branches stay where they are and
 the Stormcaller branch starts further out between two of them.
 
 ![The whole circle with nine branches](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.4.0/wiki/skill-tree-class-overview.png)
@@ -114,9 +114,9 @@ above the Fire and Frost staves and use the points of the Weapon Skills tab (at 
 
 More RPG Classes – Skill Tree has its own, larger class circle and its own Weapon Skills tab.
 
-- **`mode = "class_tree"` (default):** the Stormcaller branch goes into its circle (between Frost and Air, 20 branches),
+- **`"mode": "class_tree"` (default):** the Stormcaller branch goes into its circle (between Frost and Air, 20 branches),
   the Lightning Bolt nodes go into its Weapon Skills tab, next to the wands.
-- **`mode = "auto"` or `"own_tab"`:** Stormcaller keeps its separate tab (see below), and there are no Lightning Bolt
+- **`"mode": "auto"` or `"own_tab"`:** Stormcaller keeps its separate tab (see below), and there are no Lightning Bolt
   nodes in the Weapon Skills tab.
 
 ## With Samurai RPG Class
@@ -127,7 +127,7 @@ More RPG Classes.
 
 ## Separate Stormcaller tab
 
-With `mode = "own_tab"`, and with More RPG Classes and `mode = "auto"`, Stormcaller has its own tab **"Stormcaller"**
+With `"mode": "own_tab"`, and with More RPG Classes and `"mode": "auto"`, Stormcaller has its own tab **"Stormcaller"**
 with the same 28 nodes, as up to 0.3.0. It is also used when the branch cannot be added to the Class Skills tab (see
 [If something goes wrong](#if-something-goes-wrong)).
 
@@ -142,7 +142,7 @@ In the separate tab, Stormcaller counts as a class of its own:
 - Without the lock a player could fill both tabs and have twice the points.
 - Players who already have both keep them.
 - Leftover Stormcaller nodes in the Class Skills tab (see below) do not count as another class.
-- Switch it off with `class_lock = false` in `stormcaller-server.toml`, section `[skill_tree]` (see [[Configuration]]).
+- Switch it off with `"class_lock": false` in `server.json`, section `skill_tree` (see [[Configuration]]).
   In the Class Skills tab itself the lock is not needed, there you can only take one class anyway.
 
 ## Switching between the tabs
@@ -153,8 +153,8 @@ Stormcaller cleans up after every login and `/reload`:
 | What happened | What Stormcaller does | Chat message |
 |---|---|---|
 | The branch is now in the Class Skills tab (e.g. a world from 0.3.0) | Nodes in the separate tab are reset; their points can be spent again. The experience of the separate tab stays saved | "Stormcaller is now part of the Class Skills tab. Nodes reset in the Stormcaller tab: n. …" |
-| The branch is now in the separate tab on purpose (`mode` changed, or More RPG Classes added while `mode = "auto"`) | Stormcaller nodes in the Class Skills tab are reset. The experience of the separate tab is raised once to that of the Class Skills tab (it never adds up) | "Stormcaller has its own tab again. Stormcaller nodes reset in Class Skills: n. …" |
-| The Lightning Bolt nodes are off on purpose (`weapon_skills = false`, More RPG Classes without `class_tree`) | Our nodes in the Weapon Skills tab are reset | "Lightning Bolt nodes were removed from Weapon Skills: n. …" |
+| The branch is now in the separate tab on purpose (`mode` changed, or More RPG Classes added while `"mode": "auto"`) | Stormcaller nodes in the Class Skills tab are reset. The experience of the separate tab is raised once to that of the Class Skills tab (it never adds up) | "Stormcaller has its own tab again. Stormcaller nodes reset in Class Skills: n. …" |
+| The Lightning Bolt nodes are off on purpose (`"weapon_skills": false`, More RPG Classes without `class_tree`) | Our nodes in the Weapon Skills tab are reset | "Lightning Bolt nodes were removed from Weapon Skills: n. …" |
 
 - Points are never lost: they are counted from the nodes you have, so reset nodes give their points back.
 - A change of `mode`, `class_tree_layout` or `weapon_skills` applies after `/reload` or a restart.
@@ -192,8 +192,9 @@ together. Effects that are running end with their duration.
 - **Values of the Lightning Bolt nodes:** the spell files `data/stormcaller/spell/weapon_lightning_root.json`,
   `weapon_lightning_jump.json` and `weapon_lightning_burst.json` (see [Changing spell values](Changing-Spell-Values)).
 - Both layout files are in the built-in datapack `resourcepacks/skill_tree`, which only loads with Skill Tree. Replace
-  them with a datapack or KubeJS; they are read on every load and `/reload`. (Datapack id on Forge 1.20.1:
-  `builtin/stormcaller_skill_tab`, see [Forge 1.20.1](Forge-1.20.1).)
+  them with a datapack or KubeJS; they are read on every load and `/reload`. Datapack id: `mod/stormcaller:resourcepacks/skill_tree`
+  on NeoForge, `stormcaller:skill_tree` on Fabric (on Forge 1.20.1 `builtin/stormcaller_skill_tab`, see
+  [Forge 1.20.1](Forge-1.20.1)).
 - The separate tab is in the same datapack, under `data/stormcaller/puffish_skills/categories/stormcaller/`. Datapacks and
   KubeJS can replace single files there.
 - A pack that changes the Class Skills or Weapon Skills tab still gets the Stormcaller nodes, as long as the result is

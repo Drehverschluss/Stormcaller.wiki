@@ -4,7 +4,7 @@
 
 Stormcaller adds **Lightning as a fourth school of magic** to Wizards (RPG Series), next to Arcane, Fire and Frost:
 bolts that jump from enemy to enemy, strikes from the sky, a storm cloud, a storm elemental, robes from tier 2 to 4,
-wands, staves and a spell book. Minecraft 1.21.1, NeoForge.
+wands, staves and a spell book. Minecraft 1.21.1, for **NeoForge** and **Fabric** with the same content on both loaders.
 
 There is also a version for **Forge 1.20.1** with the same content (bug fixes only). What is different there is on the
 page [Forge 1.20.1](Forge-1.20.1).
@@ -23,7 +23,8 @@ page [Forge 1.20.1](Forge-1.20.1).
   (Fulgurite and Stormweave), wands, staves, the Amber Lightning Staff with its passive Stored Charge and the unique
   Stormbringer Staff with Ball Lightning and Skyfall. The Wizard Robe and the Wizard Staff of Wizards get lightning power
   too. Since 0.3.0 the robes have a new look; the old one is a built-in resource pack. See [[Equipment]].
-- **Jewelry and relics** (with Curios API): two unique ring and amulet pairs and three relics. See
+- **Jewelry and relics** (with Curios API on NeoForge or Trinkets on Fabric): two unique ring and amulet pairs and
+  three relics. See
   [Jewelry and relics](Jewelry-and-Relics).
 - **Skill tree** (with Skill Tree (RPG Series)): Stormcaller is a class in the Class Skills tab (28 nodes), and
   Lightning Bolt has three nodes in the Weapon Skills tab. See [Skill tree](Skill-Tree).
@@ -33,37 +34,40 @@ page [Forge 1.20.1](Forge-1.20.1).
 
 ## Quick start
 
-1. Install NeoForge for Minecraft 1.21.1 and the required mods below.
-2. Put the Stormcaller jar into the `mods` folder of the **server and every client**.
+1. Install NeoForge or Fabric for Minecraft 1.21.1 and the required mods below.
+2. Put the Stormcaller jar for your loader (`stormcaller-neoforge-…` or `stormcaller-fabric-…`) into the `mods` folder
+   of the **server and every client**.
 3. Craft a Lightning Wand or a Lightning Staff and start casting. See [Getting started](Getting-Started).
 
 ### Required
 
-| Mod | Version |
-|---|---|
-| [Wizards (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/wizards) | 3.1.3 or newer |
-| [Spell Engine](https://www.curseforge.com/minecraft/mc-mods/spell-engine) | 1.10.9 or newer |
-| [Spell Power Attributes](https://www.curseforge.com/minecraft/mc-mods/spell-power) | 1.6.0 or newer (needed by Spell Engine anyway) |
-| [Armor Model API](https://www.curseforge.com/minecraft/mc-mods/armor-model-api) | 1.1.0 or newer (needed by Wizards anyway) |
+| Mod | Version | Loader |
+|---|---|---|
+| [Wizards (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/wizards) | 3.1.3 or newer | both |
+| [Spell Engine](https://www.curseforge.com/minecraft/mc-mods/spell-engine) | 1.10.9 or newer | both |
+| [Spell Power Attributes](https://www.curseforge.com/minecraft/mc-mods/spell-power) | 1.6.0 or newer (needed by Spell Engine anyway) | both |
+| [Armor Model API](https://www.curseforge.com/minecraft/mc-mods/armor-model-api) | 1.1.0 or newer (needed by Wizards anyway) | both |
+| [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) | 0.115.6 or newer (needed by Spell Engine anyway) | Fabric only |
 
-Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Lightning Rune (on Forge 1.20.1 always,
-there is no RunelessRPG for 1.20.1).
+Wizards also needs Runes. Without RunelessRPG every lightning spell costs a Lightning Rune (on Fabric and on Forge 1.20.1
+always, RunelessRPG only exists for NeoForge 1.21.1).
 
 ### Recommended
 
 | Mod | What it adds |
 |---|---|
 | [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) | Proper weapon mechanics for the wands and staves |
-| [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg) | Cast with mana instead of runes. The lightning spells cost mana by their tier, like the Wizards spells (1.21.1 only) |
+| [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg) | Cast with mana instead of runes. The lightning spells cost mana by their tier, like the Wizards spells (NeoForge 1.21.1 only) |
 
 ### Optional
 
 | Mod | What it adds | Without it |
 |---|---|---|
-| [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) | Rings, amulets and relics (Accessories works too, through a Curios compatibility layer) | The jewelry and relic items do not exist |
+| [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) (NeoForge) | Rings, amulets and relics (Accessories works too, through a Curios compatibility layer) | The jewelry and relic items do not exist |
+| [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets) (Fabric) | Rings, amulets and relics | The jewelry and relic items do not exist |
 | [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) | Stormcaller as a class in the Class Skills tab, Lightning Bolt nodes in the Weapon Skills tab | No Stormcaller nodes |
 | [Combat Roll](https://www.curseforge.com/minecraft/mc-mods/combat-roll) | The two roll passives of the skill tree | They can be taken, but never trigger (red note in the tooltip) |
-| [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) (Forge 1.20.1: [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge)) | The Amber Lightning Staff and its recipe | No Amber Lightning Staff |
+| [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) (NeoForge and Fabric; Forge 1.20.1: [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge)) | The Amber Lightning Staff and its recipe | No Amber Lightning Staff |
 
 ![Battle](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/01-kampfbild.png)
 
@@ -75,12 +79,12 @@ there is no RunelessRPG for 1.20.1).
 | [[Spells]] | All 8 spells with their values and costs |
 | [[Shock]] | Shock chance, Shocked, stun, bosses |
 | [[Equipment]] | Robes, set bonuses, weapons, smithing |
-| [Jewelry and relics](Jewelry-and-Relics) | Rings, amulets and relics (Curios API) |
+| [Jewelry and relics](Jewelry-and-Relics) | Rings, amulets and relics (Curios API or Trinkets) |
 | [Skill tree](Skill-Tree) | The Stormcaller class and the Lightning Bolt nodes (Skill Tree) |
 | [Loot, trades and advancements](Loot-Trades-and-Advancements) | Loot tiers and tags, Wizard Merchant, advancements |
 | [[Configuration]] | All config files and options |
 | [Changing spell values](Changing-Spell-Values) | Spell values with a datapack, shock and target markers |
-| [[Compatibility]] | Tested versions, other mods, shaders, servers |
+| [[Compatibility]] | Tested versions on NeoForge and Fabric, other mods, shaders, servers |
 | [Forge 1.20.1](Forge-1.20.1) | The version for Forge 1.20.1: versions and differences |
 | [[FAQ]] | Common questions |
 | [[Credits]] | Dependencies and license |

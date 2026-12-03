@@ -1,32 +1,67 @@
 # Configuration
 
-Stormcaller has two TOML configs and five JSON configs, all in the `config` folder. Spell values (damage, cooldowns,
-jumps, shock chance …) are not in a config; they live in the spell files and are changed with a datapack, see
-[Changing spell values](Changing-Spell-Values).
+Stormcaller has seven JSON configs, all in `config/stormcaller/`. They are the same on NeoForge and Fabric. Spell values
+(damage, cooldowns, jumps, shock chance …) are not in a config; they live in the spell files and are changed with a
+datapack, see [Changing spell values](Changing-Spell-Values).
 
 | File | Side | Content | When a change applies |
 |---|---|---|---|
-| `stormcaller-server.toml` | server (sent to clients) | Tier 1 lightning values, shock, ricochet fix, merchant offers, skill tree (where the branch goes, Lightning Bolt nodes, lock), staff balls, Stored Charge | While the game runs (except `[wizards_tier_one]`: restart) |
-| `stormcaller-client.toml` | client only | Lightning visuals | As soon as the file is saved |
-| `stormcaller/equipment.json` | server and client | Robes and weapons | Restart |
-| `stormcaller/effects.json` | server and client | Static Shield, Galvanic Rush | Restart |
-| `stormcaller/summoned_entities.json` | server and client | Storm Elemental base values | Restart |
-| `stormcaller/trinkets.json` | server and client | Rings, amulets, relic effects, Ball Lightning (relic and Stormbringer Staff) | Restart |
-| `stormcaller/tweaks.json` | server and client | Items that need other mods | Restart |
+| `server.json` | server (sent to clients) | Tier 1 lightning values, shock, ricochet fix, merchant offers, skill tree (where the branch goes, Lightning Bolt nodes, lock), staff balls, Stored Charge | On `/reload` (except `wizards_tier_one`: server restart) |
+| `client.json` | client only | Lightning visuals | On restart or when the resources are reloaded (F3+T) |
+| `equipment.json` | server and client | Robes and weapons | Restart |
+| `effects.json` | server and client | Static Shield, Galvanic Rush | Restart |
+| `summoned_entities.json` | server and client | Storm Elemental base values | Restart |
+| `trinkets.json` | server and client | Rings, amulets, relic effects, Ball Lightning (relic and Stormbringer Staff) | Restart |
+| `tweaks.json` | server and client | Items that need other mods | Restart |
 
-- The **server TOML** is sent to every client when it logs in, so item tooltips on the client show the values the
-  server uses. NeoForge reloads it when the file changes; players who are already online see a changed value in the
-  tooltips after they log in again.
-- The **JSON files are not sent** to the clients. They are read once at startup on each side. On a server, give the
-  clients the same files, otherwise their tooltips show other numbers than the server uses (and with `tweaks.json` the
-  item lists would not match).
-- JSON has no comments, so all fields are explained below. A file that is missing is written again with the defaults.
-- On [Forge 1.20.1](Forge-1.20.1) `stormcaller-server.toml` is in the `serverconfig` folder of each world, and the JSON
-  files use other names for the operations. Keys and defaults are the same.
+- `server.json` is sent to every player when they join and again after every `/reload`, so item tooltips always show the
+  values the server uses.
+- `server.json` and `client.json` explain every value in the file: each section starts with a `_comment` list with the
+  meaning, the default and the range. Stormcaller writes these comments anew on every load, so changes to them are lost.
+- Wrong values are corrected and reported in the log: a number out of range is set to the nearest allowed value, an
+  unknown choice or a value of the wrong type gets the default, a missing key is added, an unknown key is removed.
+  Whenever a value had to be changed or removed, the file as it was is kept as `server.json.bak` or `client.json.bak`.
+- A file that is not valid JSON is never overwritten, this holds for all seven files. Stormcaller uses the defaults
+  (after `/reload`: the values in effect before), writes an error into the log and shows a red chat line to operators.
+  Fix the file and use `/reload` (`server.json`), F3+T (`client.json`) or restart (the other five).
+- The other five JSON files are not sent to the clients. They are read once at startup on each side. On a server, give
+  the clients the same files, otherwise their tooltips show other numbers than the server uses (and with `tweaks.json`
+  the item lists would not match). A missing file is written again with the defaults.
+- The tables below explain all fields. In the examples, only the keys that matter are shown; the rest of the file stays
+  as it is.
+- On [Forge 1.20.1](Forge-1.20.1) the old TOML configs of 0.4.1 are still used: `stormcaller-server.toml` in the
+  `serverconfig` folder of each world and `stormcaller-client.toml` in `config/`. Their sections (`[shock]` and so on)
+  and keys are the same as in `server.json` and `client.json`; the JSON files there use other names for the operations.
 
-## `stormcaller-server.toml`
+## For pack makers
 
-### `[wizards_tier_one]`
+- Ship the files in `config/stormcaller/` with your pack (`server.json`, `client.json` and the five others you changed).
+  `defaultconfigs/` is not used for them.
+- The built-in resource pack with the original robe look has the pack id
+  `mod/stormcaller:resourcepacks/stormcaller_original_armor` on NeoForge and `stormcaller:stormcaller_original_armor`
+  on Fabric, see [Robe look](Equipment#robe-look).
+- Side note, not a Stormcaller topic: the RPG Series takes its loot from `config/rpg_series/tag_cache.json`. In a fresh
+  installation it is filled when the tags are loaded the first time, so chests only contain RPG Series items (also the
+  Stormcaller ones) after the first `/reload` or restart.
+
+## Moving from 0.4.1 and older (TOML)
+
+Up to 0.4.1 the values of `server.json` and `client.json` were in `config/stormcaller-server.toml` and
+`config/stormcaller-client.toml`. This only concerns NeoForge, the Fabric version started with the JSON files.
+
+On the first start of a newer version, as long as `server.json` or `client.json` does not exist yet, Stormcaller takes
+the values over from the TOML file (or from `defaultconfigs/` if there is none in `config/`) and renames the TOML file
+to `.toml.migrated`. The log lists every value that differs from the default. An old key `fix_all_spells` (up to 0.2.0)
+is taken over as `fix_ricochet_all_spells`.
+
+A per-world file `saves/<world>/serverconfig/stormcaller-server.toml` is not taken over, because `server.json` counts
+for every world. The log names such a file on every server start; copy its values into `server.json` by hand.
+
+If a pack update brings an old TOML file again after `server.json` exists, it is not read; the log says so.
+
+## `server.json`
+
+### `wizards_tier_one`
 
 Lightning power for the tier 1 gear of Wizards. Stormcaller uses the same modifier ids as Spell Engine, so an entry for
 `spell_power:lightning` in `config/wizards/equipment_v2.json` always wins and nothing counts twice. Changes need a
@@ -42,7 +77,7 @@ has one, that entry stays where the Wizards config puts it.
 | `wizard_robe_lightning` | 0.2 | 0 – 10 | Lightning Spell Power per Wizard Robe piece (multiplier on the base, 0.2 = +20 %) |
 | `wizard_staff_lightning` | 5.0 | 0 – 1000 | Flat Lightning Spell Power of the Wizard Staff (main hand) |
 
-### `[shock]`
+### `shock`
 
 See [[Shock]] for how it works.
 
@@ -60,7 +95,7 @@ See [[Shock]] for how it works.
 | `slow_seconds` | 1.0 | 0 – 60 | Bosses: duration of the slow |
 | `slow_cooldown_seconds` | 3.0 | 0 – 600 | Bosses: after a slow ends, the same target cannot be slowed again for this long. Stages of Shocked still stack |
 
-### `[ricochet]`
+### `ricochet`
 
 Spell Engine moves a projectile a full step right after it jumps to the next target, without a hit check, so fast
 projectiles fly through that target. Stormcaller's fix keeps the projectile in place for that one tick and searches the
@@ -77,22 +112,23 @@ past it (Lightning Bolt hit only 2 of 3 enemies standing close together). It alw
 on the first start (one line in the log), afterwards only the new name is in the file.
 
 **For modpack makers:** to fix the ricochet bug of Spell Engine for all spells, for example the Frostbolt of Wizards (then
-3 hits instead of 1–2), set this in `config/stormcaller-server.toml`:
+3 hits instead of 1–2), set this in `config/stormcaller/server.json`:
 
-```toml
-[ricochet]
-fix_ricochet_all_spells = true
+```json
+"ricochet": {
+  "fix_ricochet_all_spells": true
+}
 ```
 
 If your pack or a guide still uses `fix_all_spells`, please change it to the new name.
 
-### `[trades]`
+### `trades`
 
 | Option | Default | Meaning |
 |---|---|---|
 | `wizard_merchant` | true | The Wizard Merchant also offers Lightning Rune (level 1), Lightning Wand (level 2) and an enchanted Lightning Staff (level 5). false: no lightning offers. Applies to offers rolled from then on, merchants keep the offers they have |
 
-### `[skill_tree]`
+### `skill_tree`
 
 Only used with Skill Tree (RPG Series). Changes apply after `/reload` or a restart. See [Skill tree](Skill-Tree) for what
 happens to taken nodes when the branch moves.
@@ -101,33 +137,36 @@ happens to taken nodes when the branch moves.
 |---|---|---|
 | `mode` | `"class_tree"` | Where the Stormcaller branch goes. `class_tree`: into the Class Skills tab of Skill Tree, also with More RPG Classes – Skill Tree (then into its circle). `auto`: like `class_tree`, but with More RPG Classes the separate Stormcaller tab. `own_tab`: always the separate tab, like up to 0.3.0 |
 | `class_tree_layout` | `"respace"` | How the branch gets its place in the Class Skills tab. `respace`: all branches of the circle are spread out evenly again and move a little further out if needed (only positions change). `gap`: the other branches stay, the Stormcaller branch starts further out between two of them. `respace` falls back to `gap` if the circle is not regular |
-| `weapon_skills` | true | Three Lightning Bolt nodes in the Weapon Skills tab. With More RPG Classes only with `mode = "class_tree"` (then in its Weapon Skills tab) |
+| `weapon_skills` | true | Three Lightning Bolt nodes in the Weapon Skills tab. With More RPG Classes only with `"mode": "class_tree"` (then in its Weapon Skills tab) |
 | `class_lock` | true | Separate tab only: a player with a class in the Class Skills tab cannot take the Stormcaller root, and the other way round. Players who already have both keep them. In the Class Skills tab itself only one class can be taken anyway |
 
-**New default in 0.4.0:** `mode = "class_tree"`. Configs from 0.3.0 get the new keys with their defaults on the first
+**New default in 0.4.0:** `"mode": "class_tree"`. Configs from 0.3.0 get the new keys with their defaults on the first
 start. A config in which `mode` is already set keeps its value.
 
-Examples:
+Examples (JSON has no comments, so the explanation is above each one):
 
-```toml
-[skill_tree]
-# More RPG Classes - Skill Tree installed, but keep the separate Stormcaller tab (no Lightning Bolt nodes then)
-mode = "auto"
+More RPG Classes – Skill Tree installed, but keep the separate Stormcaller tab (no Lightning Bolt nodes then):
+
+```json
+"skill_tree": {
+  "mode": "auto"
+}
 ```
 
-```toml
-[skill_tree]
-# Class Skills tab, but leave the other branches where they are
-mode = "class_tree"
-class_tree_layout = "gap"
-# no Lightning Bolt nodes in the Weapon Skills tab
-weapon_skills = false
+Class Skills tab, but leave the other branches where they are, and no Lightning Bolt nodes in the Weapon Skills tab:
+
+```json
+"skill_tree": {
+  "mode": "class_tree",
+  "class_tree_layout": "gap",
+  "weapon_skills": false
+}
 ```
 
 The place of the branch and of the Lightning Bolt nodes is data, see
 [Skill tree: For pack makers](Skill-Tree#for-pack-makers).
 
-### `[ball_lightning]`
+### `ball_lightning`
 
 Ball Lightning of the Stormbringer Staff (see [[Equipment]]). Movement, lifetime, pulse, range and target count of all
 balls are in `trinkets.json`, chance, cooldown, damage and shock chance in the spell files.
@@ -136,7 +175,7 @@ balls are in `trinkets.json`, chance, cooldown, damage and shock chance in the s
 |---|---|---|---|
 | `max_staff_balls` | 3 | 1 – 10 | Most staff balls one player can have at once. Each lives its full time; at the limit, casting again ends the oldest one. The relic ball counts on its own (always one at most) |
 
-### `[stored_charge]`
+### `stored_charge`
 
 Stored Charge, the passive of the Amber Lightning Staff (see [[Equipment]]). The trigger (which hits charge, at most
 one per tick) is in the spell file `stormcaller:stored_charge`.
@@ -149,18 +188,18 @@ one per tick) is in the spell file `stormcaller:stored_charge`.
 | `discharge_shock_chance` | 1.0 | 0 – 1 | Base shock chance of every hit of the discharging Lightning Bolt (1.0 = always; bosses are slowed instead of stunned) |
 | `discharge_hits_charge` | false | | true: the hits of the discharging Lightning Bolt charge the staff again (in groups of 5 or more enemies it is full again right away). false: they give no charge |
 
-## `stormcaller-client.toml`
+## `client.json`
 
 Only changes what this client draws; spells work the same either way.
 
 | Option | Default | Range | Meaning |
 |---|---|---|---|
-| `[fx] arcs_enabled` | true | | Draw lightning arcs: jumps between targets, arcs at impacts, the Lightning Nova ring and strikes. Flashes, sparks and flying projectiles are always drawn |
-| `[fx] strength` | `FULL` | `FULL`, `REDUCED` | `FULL`: branches, wide glow and sky flashes. `REDUCED`: thinner, no branches, fewer sparks, no sky flash |
-| `[fx] max_arcs` | 64 | 0 – 1024 | Most arcs at the same time; when more arrive, the oldest are removed |
-| `[items] crystal_arcs` | true | | Small arcs at the crystal of the Stormbringer Staff while it is held |
+| `fx` → `arcs_enabled` | true | | Draw lightning arcs: jumps between targets, arcs at impacts, the Lightning Nova ring and strikes. Flashes, sparks and flying projectiles are always drawn |
+| `fx` → `strength` | `FULL` | `FULL`, `REDUCED` | `FULL`: branches, wide glow and sky flashes. `REDUCED`: thinner, no branches, fewer sparks, no sky flash |
+| `fx` → `max_arcs` | 64 | 0 – 1024 | Most arcs at the same time; when more arrive, the oldest are removed |
+| `items` → `crystal_arcs` | true | | Small arcs at the crystal of the Stormbringer Staff while it is held |
 
-## `stormcaller/equipment.json`
+## `equipment.json`
 
 Robes and weapons, in the same format as the equipment configs of Wizards (Spell Engine). Two sections:
 
@@ -187,7 +226,7 @@ Operations: `ADD_VALUE` adds a flat amount (+5 Lightning Spell Power), `ADD_MULT
 (0.25 = +25 %), `ADD_MULTIPLIED_TOTAL` multiplies the total. On Forge 1.20.1 they are called `ADDITION`,
 `MULTIPLY_BASE` and `MULTIPLY_TOTAL`.
 
-Example: the Lightning Robe hat with mana from RunelessRPG added (1.21.1 only).
+Example: the Lightning Robe hat with mana from RunelessRPG added (NeoForge 1.21.1 only).
 
 ```json
 "head": {
@@ -202,7 +241,7 @@ Example: the Lightning Robe hat with mana from RunelessRPG added (1.21.1 only).
 
 The set bonuses of the tier 4 robes are not in this file; they are datapack files (`data/stormcaller/equipment_set/`).
 
-## `stormcaller/effects.json`
+## `effects.json`
 
 Attribute modifiers of two status effects, same format as `config/wizards/effects.json`.
 
@@ -231,7 +270,7 @@ Attribute modifiers of two status effects, same format as `config/wizards/effect
 - Static Shield: −0.1 = 10 % less damage taken. The spell tooltip reads the value from here.
 - Galvanic Rush: speed per stage (Minecraft multiplies it with the stage, up to 3 stages).
 
-## `stormcaller/summoned_entities.json`
+## `summoned_entities.json`
 
 Base values of the Storm Elemental, same format as `config/wizards/summoned_entities.json`. The spell file adds the
 scaling with your Lightning Spell Power on top (see [[Spells]]).
@@ -257,9 +296,10 @@ scaling with your Lightning Spell Power on top (see [[Spells]]).
 }
 ```
 
-## `stormcaller/trinkets.json`
+## `trinkets.json`
 
-Values of the jewelry and relics (only used with Curios API). The file has a `_comment` field that explains it.
+Values of the jewelry and relics (only used with Curios API on NeoForge or Trinkets on Fabric). The file has a
+`_comment` field that explains it.
 
 | Field | Meaning |
 |---|---|
@@ -273,8 +313,8 @@ Values of the jewelry and relics (only used with Curios API). The file has a `_c
 | `ball_lightning.spawn_distance` | The ball appears this many blocks in front of the player (1.5, range 0 – 8) |
 
 These values apply to the ball of the Caged Ball Lightning and to the ball of the Stormbringer Staff. The section is read
-also without Curios API. Chance, cooldown, damage and shock chance are in the spell files (datapack), the most staff
-balls at once in `stormcaller-server.toml` (`[ball_lightning]`).
+also without Curios API or Trinkets. Chance, cooldown, damage and shock chance are in the spell files (datapack), the most staff
+balls at once in `server.json` (section `ball_lightning`).
 
 ```json
 "ball_lightning": {
@@ -287,7 +327,7 @@ balls at once in `stormcaller-server.toml` (`[ball_lightning]`).
 }
 ```
 
-## `stormcaller/tweaks.json`
+## `tweaks.json`
 
 | Field | Default | Meaning |
 |---|---|---|

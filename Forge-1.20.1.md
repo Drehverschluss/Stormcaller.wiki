@@ -1,15 +1,16 @@
 # Forge 1.20.1
 
-Stormcaller is made for **NeoForge 1.21.1**. There is also a version for **Forge 1.20.1**, for players and packs that
-stay on 1.20.1. It has the same spells, items, values and skill tree as 0.4.1 for 1.21.1. This page lists everything
-that is different on Forge 1.20.1. All other pages of this wiki apply to both versions.
+Stormcaller is made for **NeoForge and Fabric 1.21.1**. There is also a version for **Forge 1.20.1**, for players and
+packs that stay on 1.20.1. It has the same spells, items, values and skill tree as 0.4.1 for NeoForge 1.21.1. This page
+lists everything that is different on Forge 1.20.1. All other pages of this wiki apply to it too, except what they say
+about the JSON configs of 0.5.0 (see [Config files](#config-files)).
 
 - **Where:** the same [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/stormcaller-rpg-series-plus),
   the files for 1.20.1 (version names like `0.4.1+1.20.1`). The source is in the branch
   [1.20.1](https://github.com/Drehverschluss/Stormcaller/tree/1.20.1).
-- **Bug fixes only.** The 1.20.1 version gets bug fixes, but no new features. New content comes to the 1.21.1 version.
+- **Bug fixes only.** The 1.20.1 version gets bug fixes, but no new features. New content comes to the 1.21.1 versions.
 - **Forge only.** NeoForge 1.20.1 is not supported (Stormcaller needs Forge 47.4 or newer, and several mods it works
-  with are not made for NeoForge 1.20.1). There is no Fabric version.
+  with are not made for NeoForge 1.20.1). The Fabric version is for 1.21.1 only.
 
 ## Versions
 
@@ -46,9 +47,9 @@ caused by Stormcaller.
 
 ## Differences for players
 
-- **No mana, runes only.** RunelessRPG only exists for 1.21.1. On 1.20.1 every lightning spell costs one Lightning Rune,
+- **No mana, runes only.** RunelessRPG only exists for NeoForge 1.21.1. On 1.20.1 every lightning spell costs one Lightning Rune,
   like the Wizards spells. The recipes for Lightning Runes and the runes of the Wizard Merchant are the same. Everything
-  this wiki says about mana costs only applies to 1.21.1.
+  this wiki says about mana costs only applies to NeoForge 1.21.1.
 - **Amber Lightning Staff:** it needs [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge),
   the Forge port of Better End. It has the same mod id (`betterend`) and the same Amber Gem and Aeternium Ingot, so the
   staff, its recipe and its loot work the same.
@@ -63,14 +64,16 @@ caused by Stormcaller.
 
 ### Config files
 
-| What | NeoForge 1.21.1 | Forge 1.20.1 |
+| What | 1.21.1 (NeoForge and Fabric, since 0.5.0) | Forge 1.20.1 |
 |---|---|---|
-| `stormcaller-server.toml` | `config/stormcaller-server.toml` | per world: `<world>/serverconfig/stormcaller-server.toml`. Defaults for new worlds: `defaultconfigs/stormcaller-server.toml` |
-| `stormcaller-client.toml` | `config/` | `config/` (same) |
-| JSON configs | `config/stormcaller/` | `config/stormcaller/` (same) |
+| Server config | `config/stormcaller/server.json` | TOML, per world: `<world>/serverconfig/stormcaller-server.toml`. Defaults for new worlds: `defaultconfigs/stormcaller-server.toml` |
+| Client config | `config/stormcaller/client.json` | TOML: `config/stormcaller-client.toml` |
+| The five other JSON configs | `config/stormcaller/` | `config/stormcaller/` (same) |
 | Operations in the JSON configs and in attribute modifiers of spell files | `ADD_VALUE`, `ADD_MULTIPLIED_BASE`, `ADD_MULTIPLIED_TOTAL` | `ADDITION`, `MULTIPLY_BASE`, `MULTIPLY_TOTAL` |
 
-The keys and default values of all config files are the same, see [[Configuration]].
+The sections, keys and default values of all config files are the same, see [[Configuration]]. In the TOML files a
+section is written as `[shock]`, a value as `stun_seconds = 0.5`; in `server.json` the same is
+`"shock": { "stun_seconds": 0.5 }`.
 
 ### Datapacks
 
@@ -86,6 +89,10 @@ The keys and default values of all config files are the same, see [[Configuratio
 | Conditions in recipes and advancements | `neoforge:mod_loaded` | `forge:mod_loaded` |
 | Built-in skill tree datapack (only with Skill Tree) | `mod/stormcaller:resourcepacks/skill_tree` | `builtin/stormcaller_skill_tab` |
 | Built-in resource pack Stormcaller_Original_Armor | `mod/stormcaller:resourcepacks/stormcaller_original_armor` | the same |
+
+On Fabric 1.21.1 the folders and `pack_format` are the same as on NeoForge 1.21.1; the conditions there are
+`fabric:load_conditions`, and the built-in packs have the ids `stormcaller:skill_tree` and
+`stormcaller:stormcaller_original_armor`.
 
 - The files of the skill tree datapack have the same paths on both versions
   (`data/stormcaller/stormcaller_skill_tree/class_branch.json` and `weapon_branch.json`,
