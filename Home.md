@@ -6,8 +6,8 @@ Stormcaller adds **Lightning as a fourth school of magic** to Wizards (RPG Serie
 bolts that jump from enemy to enemy, strikes from the sky, a storm cloud, a storm elemental, robes from tier 2 to 4,
 wands, staves and a spell book. Minecraft 1.21.1, for **NeoForge** and **Fabric** with the same content on both loaders.
 
-There is also a version for **Forge 1.20.1** with the same content (bug fixes only). What is different there is on the
-page [Forge 1.20.1](Forge-1.20.1).
+There is also a version for **Minecraft 1.20.1**, for **Forge** and **Fabric**, with the same content (bug fixes only).
+What is different there is on the page [Minecraft 1.20.1](Minecraft-1.20.1).
 
 > Stormcaller is an unofficial addon for **[Wizards (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/wizards)**
 > by Daedelus. It is built on Spell Engine and follows the style of the RPG Series, but it is not made by or affiliated
@@ -67,7 +67,7 @@ always, RunelessRPG only exists for NeoForge 1.21.1).
 | [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets) (Fabric) | Rings, amulets and relics | The jewelry and relic items do not exist |
 | [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) | Stormcaller as a class in the Class Skills tab, Lightning Bolt nodes in the Weapon Skills tab | No Stormcaller nodes |
 | [Combat Roll](https://www.curseforge.com/minecraft/mc-mods/combat-roll) | The two roll passives of the skill tree | They can be taken, but never trigger (red note in the tooltip) |
-| [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) (NeoForge and Fabric; Forge 1.20.1: [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge)) | The Amber Lightning Staff and its recipe | No Amber Lightning Staff |
+| [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) (NeoForge and Fabric 1.21.1; on 1.20.1: [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge)) | The Amber Lightning Staff and its recipe | No Amber Lightning Staff |
 
 ![Battle](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/01-kampfbild.png)
 
@@ -85,6 +85,6 @@ always, RunelessRPG only exists for NeoForge 1.21.1).
 | [[Configuration]] | All config files and options |
 | [Changing spell values](Changing-Spell-Values) | Spell values with a datapack, shock and target markers |
 | [[Compatibility]] | Tested versions on NeoForge and Fabric, other mods, shaders, servers |
-| [Forge 1.20.1](Forge-1.20.1) | The version for Forge 1.20.1: versions and differences |
+| [Minecraft 1.20.1](Minecraft-1.20.1) | The version for Forge and Fabric 1.20.1: versions and differences |
 | [[FAQ]] | Common questions |
 | [[Credits]] | Dependencies and license |

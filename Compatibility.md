@@ -1,7 +1,7 @@
 # Compatibility
 
-The tables on this page are for Minecraft 1.21.1, NeoForge and Fabric. For Forge 1.20.1 see the section
-[Forge 1.20.1](#forge-1201) below.
+The tables on this page are for Minecraft 1.21.1, NeoForge and Fabric. For Minecraft 1.20.1 (Forge and Fabric) see the
+section [Minecraft 1.20.1](#minecraft-1201) below.
 
 ## Required
 
@@ -52,12 +52,12 @@ Stormcaller. That warning comes from Better End's world settings.
 - **Samurai RPG Class** (tested 1.0.4 on NeoForge, I found no Fabric version): Stormcaller adds its nodes to its
   versions of the Class Skills and Weapon Skills
   tabs, also together with More RPG Classes. See [Skill tree](Skill-Tree). On Forge 1.20.1 Samurai needs Armory (RPG
-  Series), see [Forge 1.20.1](Forge-1.20.1#versions).
+  Series), see [Minecraft 1.20.1](Minecraft-1.20.1#versions).
 - **Other Spell Engine addons**: their lightning damage (`spell_power:lightning`) can shock with your Shock Chance and
   is increased by Shocked.
 - **Gearscope** (NeoForge): knows the Lightning school.
-- **LambDynamicLights**: the Ball Lightning gives off light (1.21.1 only, there is no such mod for Forge 1.20.1). On
-  Fabric, Spell Engine itself also gives light to flying spell projectiles and clouds with LambDynamicLights, so the
+- **LambDynamicLights**: the Ball Lightning gives off light (on 1.21.1 and on Fabric 1.20.1; there is no such mod for
+  Forge 1.20.1). On Fabric, Spell Engine itself also gives light to flying spell projectiles and clouds with LambDynamicLights, so the
   lightning spells glow a little more there. That is a feature of Spell Engine for Fabric, not of Stormcaller.
 - **Jade** and similar: the summons and helper entities have names (Storm Elemental, Thunder Cloud, Ball Lightning,
   Static Field).
@@ -69,8 +69,8 @@ Stormcaller. That warning comes from Better End's world settings.
 
 The storm cloud and the Storm Elemental are drawn with own render code. With an Iris shader pack they switch to a solid
 look that works with shaders (detected automatically, Iris is not needed). Tested with Iris on NeoForge and on Fabric
-(also with Sodium), with **Complementary** (Unbound) and **Euphoria Patches**; other shader packs are not tested. Without shaders nothing changes. On Forge 1.20.1 the same works
-with **Oculus** (tested with Complementary Unbound).
+(also with Sodium), with **Complementary** (Unbound) and **Euphoria Patches**; other shader packs are not tested. Without shaders nothing changes. On 1.20.1 the same works
+with **Oculus** on Forge and with Iris and Sodium on Fabric (tested with Complementary Unbound).
 
 ## Multiplayer and servers
 
@@ -82,9 +82,10 @@ with **Oculus** (tested with Complementary Unbound).
 - The Storm Elemental and the storm cloud stay for their full time when their owner dies, logs out or changes dimension,
   like the Frost Elemental and the Fire Wall of Wizards. The Ball Lightning ends right away.
 
-## Forge 1.20.1
+## Minecraft 1.20.1
 
-There is a version for Forge 1.20.1 with the same content, tested with Forge 47.4.28, Spell Engine 1.10.10, Wizards
-3.1.3, Curios API 5.14.1, Skill Tree 1.6.2, Combat Roll 1.3.3, Better Combat 1.9.0 and BetterEnd: Before Dawn 20.0.13.
-The tested versions of all mods, what is different and the other paths for pack makers are on the page
-[Forge 1.20.1](Forge-1.20.1). NeoForge 1.20.1 is not supported, and the Fabric version is for 1.21.1 only.
+There is a version for Forge and Fabric 1.20.1 with the same content, tested with Forge 47.4.28 and Fabric Loader 0.20.1
+(Fabric API 0.92.12), Spell Engine 1.10.10, Wizards 3.1.3, Curios API 5.14.1 (Forge), Trinkets 3.7.2 (Fabric), Skill
+Tree 1.6.2, Combat Roll 1.3.3, Better Combat 1.9.0 and BetterEnd: Before Dawn 20.0.13 and 20.0.14. The tested versions of
+all mods, what is different and the other paths for pack makers are on the page [Minecraft 1.20.1](Minecraft-1.20.1).
+NeoForge 1.20.1 is not supported.

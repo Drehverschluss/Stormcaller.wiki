@@ -29,17 +29,18 @@ datapack, see [Changing spell values](Changing-Spell-Values).
   the item lists would not match). A missing file is written again with the defaults.
 - The tables below explain all fields. In the examples, only the keys that matter are shown; the rest of the file stays
   as it is.
-- On [Forge 1.20.1](Forge-1.20.1) the old TOML configs of 0.4.1 are still used: `stormcaller-server.toml` in the
-  `serverconfig` folder of each world and `stormcaller-client.toml` in `config/`. Their sections (`[shock]` and so on)
-  and keys are the same as in `server.json` and `client.json`; the JSON files there use other names for the operations.
+- On [Minecraft 1.20.1](Minecraft-1.20.1) (Forge and Fabric) the configs are the same seven files since 0.5.0+1.20.1;
+  only the operations in the JSON files have other names there (see [Equipment](#equipmentjson)). Up to 0.4.1+1.20.1
+  Forge had one server TOML per world; how it is taken over is on the page
+  [Minecraft 1.20.1](Minecraft-1.20.1#config-files).
 
 ## For pack makers
 
 - Ship the files in `config/stormcaller/` with your pack (`server.json`, `client.json` and the five others you changed).
   `defaultconfigs/` is not used for them.
 - The built-in resource pack with the original robe look has the pack id
-  `mod/stormcaller:resourcepacks/stormcaller_original_armor` on NeoForge and `stormcaller:stormcaller_original_armor`
-  on Fabric, see [Robe look](Equipment#robe-look).
+  `mod/stormcaller:resourcepacks/stormcaller_original_armor` on NeoForge and Forge and
+  `stormcaller:stormcaller_original_armor` on Fabric, see [Robe look](Equipment#robe-look).
 - Side note, not a Stormcaller topic: the RPG Series takes its loot from `config/rpg_series/tag_cache.json`. In a fresh
   installation it is filled when the tags are loaded the first time, so chests only contain RPG Series items (also the
   Stormcaller ones) after the first `/reload` or restart.
@@ -47,7 +48,8 @@ datapack, see [Changing spell values](Changing-Spell-Values).
 ## Moving from 0.4.1 and older (TOML)
 
 Up to 0.4.1 the values of `server.json` and `client.json` were in `config/stormcaller-server.toml` and
-`config/stormcaller-client.toml`. This only concerns NeoForge, the Fabric version started with the JSON files.
+`config/stormcaller-client.toml`. This section is about NeoForge 1.21.1, the Fabric versions started with the JSON files.
+On Forge 1.20.1 the server TOML was one file per world, see [Config files](Minecraft-1.20.1#config-files).
 
 On the first start of a newer version, as long as `server.json` or `client.json` does not exist yet, Stormcaller takes
 the values over from the TOML file (or from `defaultconfigs/` if there is none in `config/`) and renames the TOML file
@@ -223,7 +225,7 @@ the value to 10 or delete the entry to get the new default).
 | `head`, `chest`, `legs`, `feet` | Per piece: `armor` (armor points) and `attributes` (list like above) |
 
 Operations: `ADD_VALUE` adds a flat amount (+5 Lightning Spell Power), `ADD_MULTIPLIED_BASE` a share of the base
-(0.25 = +25 %), `ADD_MULTIPLIED_TOTAL` multiplies the total. On Forge 1.20.1 they are called `ADDITION`,
+(0.25 = +25 %), `ADD_MULTIPLIED_TOTAL` multiplies the total. On 1.20.1 (Forge and Fabric) they are called `ADDITION`,
 `MULTIPLY_BASE` and `MULTIPLY_TOTAL`.
 
 Example: the Lightning Robe hat with mana from RunelessRPG added (NeoForge 1.21.1 only).
@@ -298,7 +300,7 @@ scaling with your Lightning Spell Power on top (see [[Spells]]).
 
 ## `trinkets.json`
 
-Values of the jewelry and relics (only used with Curios API on NeoForge or Trinkets on Fabric). The file has a
+Values of the jewelry and relics (only used with Curios API on NeoForge and Forge or Trinkets on Fabric). The file has a
 `_comment` field that explains it.
 
 | Field | Meaning |

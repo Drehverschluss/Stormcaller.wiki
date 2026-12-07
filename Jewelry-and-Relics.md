@@ -5,7 +5,7 @@
 Lightning players get the same kind of rings, amulets and relics as the other schools. They fill the gaps next to
 Jewelry (RPG Series) and Relics (RPG Series); none of these mods is needed.
 
-**Only with a slot mod:** [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) on NeoForge,
+**Only with a slot mod:** [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) on NeoForge and Forge 1.20.1,
 [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets) on Fabric. Without it these items are not registered
 at all, and Stormcaller loads without them (the log says "rings, amulets and relics: off"). On NeoForge Accessories
 works too, through its Curios compatibility layer.
@@ -15,10 +15,10 @@ works too, through its Curios compatibility layer.
 
 | | Ring | Necklace | Relic |
 |---|---|---|---|
-| NeoForge, Curios API | `ring` | `necklace` | `spell_trinket` |
+| NeoForge and Forge, Curios API | `ring` | `necklace` | `spell_trinket` |
 | Fabric, Trinkets | `hand/ring` | `chest/necklace` | `spell/trinket` |
 
-- On NeoForge Stormcaller gives the player the ring and the necklace slot (Curios creates the slot types but gives them
+- With Curios API Stormcaller gives the player the ring and the necklace slot (Curios creates the slot types but gives them
   to nobody; usually Jewelry does that). The relic slot comes from Spell Engine.
 - On Fabric all three slots come from Spell Engine's built-in Trinkets data (`trinkets_compat`), Stormcaller has no slot
   data of its own. The items are in the tags `#spell_engine:spell_ring`, `spell_necklace` and `spell_trinket`. More ring

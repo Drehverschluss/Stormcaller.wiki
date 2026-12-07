@@ -53,9 +53,9 @@ Stormcaller robes from 0.1/0.2"). It brings back the old models, textures, glow 
   nothing, the pack is not used there.
 - **Modpacks:** to turn it on by default, add the pack id to `resourcePacks` in `options.txt` (or your default
   options mod). The id depends on the loader:
-  - NeoForge: `mod/stormcaller:resourcepacks/stormcaller_original_armor`, for example
+  - NeoForge and Forge 1.20.1: `mod/stormcaller:resourcepacks/stormcaller_original_armor`, for example
     `resourcePacks:["vanilla","mod_resources","mod/stormcaller:resourcepacks/stormcaller_original_armor"]`.
-  - Fabric: `stormcaller:stormcaller_original_armor`.
+  - Fabric (1.21.1 and 1.20.1): `stormcaller:stormcaller_original_armor`.
 - Values, recipes and item ids are the same in both looks. Robes you already have just change their look.
 
 ![New default look and original look](https://raw.githubusercontent.com/Drehverschluss/Stormcaller/main/docs/images/0.3.0/11-vorher-nachher.png)
@@ -108,9 +108,9 @@ The tier 4 staff, made like the tier 4 staves of Wizards from Better End materia
 the loot tag `#rpg_series:loot_tier/tier_4_weapons`.
 
 - **Only with [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge)** (NeoForge and
-  Fabric). Without it the staff is
-  not registered at all. On Forge 1.20.1 it needs
-  [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge), the Forge port with the same
+  Fabric 1.21.1). Without it the staff is
+  not registered at all. On 1.20.1 (Forge and Fabric) it needs
+  [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge), the 1.20.1 port with the same
   items.
 - `ignore_items_required_mods: true` in `config/stormcaller/tweaks.json` registers it anyway (without a recipe, then it
   only comes from loot and commands). Server and client need the same value; it needs a restart.

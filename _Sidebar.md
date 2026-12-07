@@ -2,7 +2,7 @@
 - [[Home]]
 - [Getting started](Getting-Started)
 - [[FAQ]]
-- [Forge 1.20.1](Forge-1.20.1)
+- [Minecraft 1.20.1](Minecraft-1.20.1)
 
 **For players**
 - [[Spells]]

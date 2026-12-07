@@ -7,7 +7,7 @@ cast time, cooldown, range, jumps, radius, duration, shock chance and everything
 ## How to
 
 1. Take the original file from the Stormcaller jar (`data/stormcaller/spell/<id>.json`, the jar is a zip file) or from
-   the [source](https://github.com/Drehverschluss/Stormcaller/tree/main/src/main/resources/data/stormcaller/spell).
+   the [source](https://github.com/Drehverschluss/Stormcaller/tree/main/common/src/main/resources/data/stormcaller/spell).
 2. Put the changed copy into a datapack:
 
 ```
@@ -27,7 +27,7 @@ cast time, cooldown, range, jumps, radius, duration, shock chance and everything
 }
 ```
 
-On [Forge 1.20.1](Forge-1.20.1) the `pack_format` is 15; the spell folder and the spell files are the same.
+On [Minecraft 1.20.1](Minecraft-1.20.1) (Forge and Fabric) the `pack_format` is 15; the spell folder and the spell files are the same.
 
 3. Leave the world and join it again (singleplayer), or restart the server.
 

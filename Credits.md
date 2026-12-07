@@ -1,7 +1,7 @@
 # Credits
 
 The same text is in [CREDITS.md](https://github.com/Drehverschluss/Stormcaller/blob/main/CREDITS.md) in the repository
-(for Forge 1.20.1: [CREDITS.md in the branch 1.20.1](https://github.com/Drehverschluss/Stormcaller/blob/1.20.1/CREDITS.md)).
+(for Minecraft 1.20.1: [CREDITS.md in the branch 1.20.1](https://github.com/Drehverschluss/Stormcaller/blob/1.20.1/CREDITS.md)).
 
 ## Stormcaller
 
@@ -58,9 +58,8 @@ listed below and otherwise only refers to their ids (items, spells, tags, sounds
 - [Armor Model API](https://www.curseforge.com/minecraft/mc-mods/armor-model-api) by Daedelus (MIT): required. Draws the
   robe models. Compiled against it, not bundled.
 - [Runes](https://www.curseforge.com/minecraft/mc-mods/rune-crafting) by Daedelus (All Rights Reserved): required. On
-  1.21.1 (NeoForge and Fabric) it comes with Wizards; on Forge 1.20.1 install it yourself, Wizards lists it as optional there. The
-  Lightning Rune and the rune crafting recipe type are
-  used by id. Not bundled.
+  1.21.1 (NeoForge and Fabric) it comes with Wizards; on 1.20.1 (Forge and Fabric) install it yourself, Wizards lists it
+  as optional there. The Lightning Rune and the rune crafting recipe type are used by id. Not bundled.
 - [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) by Daedelus (All Rights Reserved):
   optional. Compiled against it for the respec. When its Class Skills and Weapon Skills tabs load, Stormcaller adds its
   own nodes to them (the Stormcaller class branch and three Lightning Bolt nodes) and reads the tabs only to find a free
@@ -69,12 +68,12 @@ listed below and otherwise only refers to their ids (items, spells, tags, sounds
   The separate skill tab is a datapack for it; compiled against its API for the class lock and for moving nodes between
   tabs. Stormcaller has mixins in Pufferfish's Skills that add its nodes to the Class Skills and Weapon Skills tabs while
   they load (only at runtime, in memory). Not bundled.
-- More RPG Classes – Skill Tree by Fichte (All Rights Reserved): optional, tested with 1.3.1 (Forge 1.20.1: 1.3.0 with More RPG Library 2.7.3). It brings its own versions
+- More RPG Classes – Skill Tree by Fichte (All Rights Reserved): optional, tested with 1.3.1 (1.20.1: 1.3.0 with More RPG Library 2.7.3, Forge and Fabric). It brings its own versions
   of the Class Skills and Weapon Skills tabs; Stormcaller adds its nodes to them the same way. Not bundled.
 - No files of Skill Tree, More RPG Classes – Skill Tree or Pufferfish's Skills are copied or bundled:
   the class branch, the Lightning Bolt nodes, their spell files and the layout files (`class_branch.json`,
   `weapon_branch.json`) are my own. Their nodes, tabs and ids are only read while the game runs.
-- [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) by C4 (LGPL-3.0-or-later): optional, NeoForge only.
+- [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) by C4 (LGPL-3.0-or-later): optional, NeoForge and Forge.
   Compiled against its API for the jewelry and relics. Not bundled.
 - Accessories by Blodhgarm, chyzman, Dr.Zeal and its Curios compatibility layer (MIT): optional, NeoForge only, no
   direct use. Not bundled.
@@ -86,9 +85,10 @@ listed below and otherwise only refers to their ids (items, spells, tags, sounds
 - [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) by quiqueck, paulevs and others
   (MIT, CC BY-NC-SA 4.0 for some assets): optional, on NeoForge and Fabric (the Fabric files have other version
   numbers). Its Amber Gem and Aeternium Ingot are used by id in one recipe, the Amber Gem also as repair material. Not
-  bundled. On Forge 1.20.1 the same items come from
-  [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge), the Forge port with the same
-  mod id (MIT, CC BY-NC-SA 4.0 for some assets; tested 20.0.13 with BCLib and WunderLib: Before Dawn). Not bundled.
+  bundled. On 1.20.1 (Forge and Fabric) the same items come from
+  [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge), the 1.20.1 port with the same
+  mod id (MIT, CC BY-NC-SA 4.0 for some assets; tested Forge 20.0.13 and 20.0.14, Fabric 20.0.14, with BCLib and
+  WunderLib: Before Dawn). Not bundled.
 - [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) by Daedelus (All Rights
   Reserved): recommended. The weapon files refer to its presets `bettercombat:wand` and `bettercombat:staff`. Not
   bundled.
@@ -102,18 +102,22 @@ listed below and otherwise only refers to their ids (items, spells, tags, sounds
 - [NeoForge](https://neoforged.net) (LGPL-2.1): the loader of the NeoForge version. Stormcaller uses the
   [NightConfig](https://github.com/TheElectronWill/night-config) library that comes with NeoForge (LGPL-3.0) only to
   read the old TOML configs of 0.4.1 once. Not bundled.
+- [Minecraft Forge](https://minecraftforge.net) (LGPL-2.1): the loader of the Forge 1.20.1 version. Stormcaller uses
+  the NightConfig library that comes with Forge (LGPL-3.0) only to read the old TOML configs of 0.4.1+1.20.1 once. Not
+  bundled.
 - [Fabric Loader](https://fabricmc.net) by FabricMC (Apache-2.0): the loader of the Fabric version. Not bundled.
 - [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) by FabricMC (Apache-2.0): required for the Fabric
   version. Compiled against it for events, networking and built-in packs. Not bundled.
 - [MultiLoader Template](https://github.com/jaredlll08/MultiLoader-Template) by Jared (jaredlll08) and contributors
-  (CC0-1.0): the Gradle setup with the modules `common`, `neoforge` and `fabric` is based on it. Only the build scripts
-  come from it; nothing of it is in the jars.
+  (CC0-1.0): the Gradle setup with the modules `common`, `neoforge` and `fabric` is based on it (on 1.20.1 `common`,
+  `forge` and `fabric`, from the template's branch 1.20.1). Only the build scripts come from it; nothing of it is in the
+  jars.
 
 ## Bundled library
 
 - [MixinExtras](https://github.com/LlamaLad7/MixinExtras) by LlamaLad7 (MIT): bundled in the Forge 1.20.1 jar (as a
   jar-in-jar, `mixinextras-forge` 0.5.5), because Forge 1.20.1 does not bring it. Stormcaller's mixins use it. The
-  1.21.1 versions use the copy that comes with NeoForge or Fabric Loader.
+  Fabric 1.20.1 version and the 1.21.1 versions use the copy that comes with Fabric Loader or NeoForge.
 
 ## License
 

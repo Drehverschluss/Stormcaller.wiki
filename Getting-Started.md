@@ -21,7 +21,7 @@ You can start with the tier 1 gear of Wizards. Stormcaller gives it lightning po
 
 ## First recipes
 
-All recipes use vanilla items (only the Amber Lightning Staff needs Better End, on Forge 1.20.1 BetterEnd: Before Dawn).
+All recipes use vanilla items (only the Amber Lightning Staff needs Better End, on 1.20.1 BetterEnd: Before Dawn).
 
 | Item | Recipe |
 |---|---|

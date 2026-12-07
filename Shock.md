@@ -66,7 +66,7 @@ boss in place. So targets in the entity type tag `#stormcaller:shock_resistant` 
 The slow is the effect **Shock Slowness** (`stormcaller:shock_slow`).
 
 `#stormcaller:shock_resistant` contains `#c:bosses`, `#mrpg_lib:stun_immune`, the Warden and the Elder Guardian
-(on Forge 1.20.1 also `#forge:bosses`). Packs can add more.
+(on 1.20.1 also `#forge:bosses`). Packs can add more.
 
 **Players** are slowed like bosses too, not stunned (option `stun_players`).
 

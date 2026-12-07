@@ -1,20 +1,21 @@
 # FAQ
 
 **Is there a version for Fabric?**
-Yes, since 0.5.0 for **Fabric 1.21.1**, on the same CurseForge page (`stormcaller-fabric-…`). It has the same content as
-the NeoForge version and needs Fabric API. Rings, amulets and relics need Trinkets there instead of Curios API. RunelessRPG
-does not exist for Fabric, so the spells cost runes. See [[Compatibility]].
+Yes, since 0.5.0 for **Fabric 1.21.1** and since 0.5.0+1.20.1 for **Fabric 1.20.1**, on the same CurseForge page
+(`stormcaller-fabric-…`). It has the same content as the NeoForge and Forge versions and needs Fabric API. Rings, amulets
+and relics need Trinkets there instead of Curios API. RunelessRPG does not exist for Fabric, so the spells cost runes. See
+[[Compatibility]] and [Minecraft 1.20.1](Minecraft-1.20.1).
 
-**Is there a version for Minecraft 1.20.1, Forge or NeoForge 1.20.1?**
-There is a version for **Forge 1.20.1**, on the same CurseForge page (files marked 1.20.1). It has the same content as
-0.4.1 and gets bug fixes only; new features come to the 1.21.1 versions. NeoForge 1.20.1 is not supported, use Forge
-there. The Fabric version is for 1.21.1 only. See [Forge 1.20.1](Forge-1.20.1).
+**Is there a version for Minecraft 1.20.1?**
+Yes, for **Forge and Fabric 1.20.1**, on the same CurseForge page (files marked 1.20.1). It has the same content as 0.4.1
+and the JSON configs of 0.5.0, and gets bug fixes only; new features come to the 1.21.1 versions. NeoForge 1.20.1 is not
+supported, use Forge there. See [Minecraft 1.20.1](Minecraft-1.20.1).
 
 **Where is `stormcaller-server.toml`?**
-Since 0.5.0 the configs are JSON files: `config/stormcaller/server.json` and `client.json`. On NeoForge the values of
-the old TOML files are taken over on the first start, and the TOML files are renamed to `.toml.migrated`. See
-[Moving from 0.4.1 and older](Configuration#moving-from-041-and-older-toml). The Forge 1.20.1 version keeps the TOML
-files, see [Forge 1.20.1](Forge-1.20.1#config-files).
+Since 0.5.0 (on 1.20.1: 0.5.0+1.20.1) the configs are JSON files: `config/stormcaller/server.json` and `client.json`.
+On NeoForge and Forge the values of the old TOML files are taken over on the first start, and the TOML files are renamed
+to `.toml.migrated`. See [Moving from 0.4.1 and older](Configuration#moving-from-041-and-older-toml); on Forge 1.20.1
+the server TOML of the first world is taken over too, see [Config files](Minecraft-1.20.1#config-files).
 
 **My lightning spells cost runes. Where do I get them?**
 Without RunelessRPG every lightning spell costs one Lightning Rune, like the Wizards spells cost theirs. Stormcaller adds
@@ -24,7 +25,7 @@ Crafting Altar. The Wizard Merchant sells 8 runes for 2 Emeralds. Or install
 runes at all (NeoForge 1.21.1 only; on Fabric and on Forge 1.20.1 the spells always cost runes). See [Getting started](Getting-Started).
 
 **I can't find the Amber Lightning Staff.**
-It needs [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) (NeoForge and Fabric; on Forge 1.20.1
+It needs [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) (NeoForge and Fabric 1.21.1; on 1.20.1
 [BetterEnd: Before Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-forge)), like the tier 4 staves of
 Wizards. Without Better End it does not exist (not in the creative tab, not in JEI). With Better End it is crafted from
 Amber Gems, Aeternium Ingots and a Lightning Rod, or found in tier 4 loot. A pack without Better End can register it
@@ -45,8 +46,8 @@ No, since 0.2.0 Stormcaller places the lightning line of the Wizard Robe and the
 Power by itself. An existing entry does no harm: it wins and nothing counts twice.
 
 **I have no rings, amulets or relics.**
-They only exist with [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) on NeoForge (or Accessories with its
-Curios layer) or [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets) on Fabric. They have no recipes; they drop from loot of the RPG Series tiers (rings and amulets in tier 4 accessories,
+They only exist with [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) on NeoForge and Forge (or Accessories with its
+Curios layer on NeoForge) or [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets) on Fabric. They have no recipes; they drop from loot of the RPG Series tiers (rings and amulets in tier 4 accessories,
 relics in tier 1 to 3 relics). See [Jewelry and relics](Jewelry-and-Relics).
 
 **Where is the Stormcaller tab?**
